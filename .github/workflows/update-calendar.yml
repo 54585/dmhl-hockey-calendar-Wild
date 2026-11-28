@@ -1,0 +1,51 @@
+name: Update DMHL Wild calendar
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * *"
+  push:
+    paths:
+      - ".github/workflows/update-calendar.yml"
+      - "dmhl_scraper.py"
+      - "calendar_generator.py"
+      - "requirements.txt"
+      - "config.json"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      TEAM: "Wild"
+      TIMEZONE: "America/Toronto"
+      ICS_OUT: "docs/wild.ics"
+      PUBLIC_URL: "https://54585.github.io/dmhl-hockey-calendar-Wild/wild.ics"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Scrape DMHL schedule
+        run: python dmhl_scraper.py
+
+      - name: Generate Apple Calendar
+        run: python calendar_generator.py
+
+      - name: Commit updated schedule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/games.json data/raw_schedule.txt docs/wild.ics
+          git diff --cached --quiet || git commit -m "Update Wild DMHL calendar"
+          git push
