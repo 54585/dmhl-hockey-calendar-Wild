@@ -101,8 +101,28 @@ async def collect():
                     pass
 
         page.on("response", on_response)
-        await page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=90_000)
-        await page.wait_for_timeout(7_000)
+        try:
+            response = await page.goto(
+                SCHEDULE_URL.split("#", 1)[0],
+                wait_until="domcontentloaded",
+                timeout=90_000,
+            )
+            await page.wait_for_timeout(3_000)
+            await page.evaluate("window.location.hash = '/533/schedule?season_id=11106'")
+            await page.wait_for_timeout(10_000)
+        except Exception as exc:
+            DEBUG.parent.mkdir(parents=True, exist_ok=True)
+            DEBUG.write_text(
+                json.dumps({
+                    "error": repr(exc),
+                    "url": page.url,
+                    "title": await page.title(),
+                    "content_length": len(await page.content()),
+                }, indent=2),
+                encoding="utf-8",
+            )
+            await browser.close()
+            raise
 
         last_height = 0
         stable = 0
@@ -172,4 +192,12 @@ async def collect():
 
 if __name__ == "__main__":
     import asyncio
-    asyncio.run(collect())
+    try:
+        asyncio.run(collect())
+    except Exception as exc:
+        OUT.parent.mkdir(parents=True, exist_ok=True)
+        Path("data/error.txt").write_text(
+            repr(exc),
+            encoding="utf-8",
+        )
+        raise
