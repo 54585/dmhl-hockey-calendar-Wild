@@ -1,0 +1,13 @@
+{
+  "team": "Toronto Wild",
+  "games": {
+    "ff5e360f3318e3b88a4b": {
+      "team": "Toronto Wild",
+      "opponent": "Whalers",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "first_seen": "2026-11-29T15:39:03.147079-05:00",
+      "last_seen": "2026-11-29T15:39:03.147079-05:00"
+    }
+  }
+}
