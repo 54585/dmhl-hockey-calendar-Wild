@@ -155,7 +155,7 @@ async def collect():
     lines = [normalize_text(x) for x in body.splitlines() if normalize_text(x)]
     games = []
     for i, line in enumerate(lines):
-        if re.search(rf"\b{re.escape(TEAM)}\b", line, re.I):
+        if re.search(rf"(?<![A-Za-z0-9]){re.escape(TEAM)}(?![A-Za-z0-9])", line, re.I):
             window = " | ".join(lines[max(0, i-6):min(len(lines), i+7)])
             dates = parse_dates(window, now)
             tm = parse_time(window)

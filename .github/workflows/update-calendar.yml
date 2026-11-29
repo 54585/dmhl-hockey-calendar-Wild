@@ -19,7 +19,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     env:
-      TEAM: "Wild"
+      TEAM: "Toronto Wild"
       TIMEZONE: "America/Toronto"
       ICS_OUT: "docs/wild.ics"
       PUBLIC_URL: "https://54585.github.io/dmhl-hockey-calendar-Wild/wild.ics"
