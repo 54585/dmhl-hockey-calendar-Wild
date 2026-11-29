@@ -53,6 +53,12 @@ def parse_time(text):
     else: h=h if h==12 else h+12
     return h,mi
 
+def parse_explicit_game_time(text):
+    m = re.search(r"on\s+(\d{4}-\d{1,2}-\d{1,2})\s+at\s+(\d{1,2}):(\d{2})", text, re.I)
+    if not m:
+        return None, None
+    return m.group(1), f"{int(m.group(2)):02d}:{int(m.group(3)):02d}"
+
 def parse_opponent(text):
     t=normalize_text(text); team=re.escape(TEAM)
     m=re.search(rf"\b([^|]+?)\s+vs\s+{team}\b",t,re.I)
@@ -106,7 +112,11 @@ async def collect():
         window=" | ".join(window_lines)
         dates=parse_dates(window,now)
         if not dates: continue
-        tm=parse_time(window); tv=f"{tm[0]:02d}:{tm[1]:02d}" if tm else None
+        explicit_date, explicit_time = parse_explicit_game_time(window)
+        if explicit_date:
+            dates=[datetime.fromisoformat(explicit_date).replace(tzinfo=TIMEZONE)]
+        tm=parse_time(window)
+        tv=explicit_time or (f"{tm[0]:02d}:{tm[1]:02d}" if tm else None)
         opp=parse_opponent(window)
         hint=next((x for x in window_lines if TEAM.lower() in x.lower()),window[:200])
         for d in dates:
