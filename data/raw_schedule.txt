@@ -1,41 +1,8 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-THU
-NOV
-26
-Nordiques
-2
-Hoggs
-7
-FINAL
 FRI
 NOV
 27
-Mutineers
-4
-Rush
-0
-FINAL
-Puxedos
-3
-Seagulls
-2
-FINAL
-District 5
-3
-Darts HC
-2
-FINAL
-Blackholes
-10
-Flames
-1
-FINAL
-Jazz
-1
-Rink Floyds
-9
-FINAL
 Black Ice
 3
 D' D's
@@ -58,28 +25,40 @@ Gents
 2
 Schooners
 7
-3RD
+FINAL
 Team China
+5
 Camels
-8:00PM
+1
+FINAL
 Merv
+7
 Surprise
-9:00PM
+3
+FINAL
 Hurricanes
+7
 Sharks
-10:00PM
+6
+FINAL
 SUN
 NOV
 29
 Flying Fish
+4
 Knights
-10:30AM
+6
+FINAL
 Tappers
+2
 Devils
-11:30AM
+3
+FINAL
 Troopers
+4
 KUHU
-12:30PM
+3
+FINAL
 MON
 NOV
 30
@@ -131,6 +110,27 @@ DEC
 Legs
 Earthers
 6:00PM
+Muffin Men
+Sahara
+7:00PM
+Hagel House
+Rockets
+8:00PM
+Verns
+Cherry's
+9:00PM
+Finishers
+Anglers
+10:00PM
+THU
+DEC
+3
+Slappers
+Generals
+8:00PM
+Leopards
+Shooters
+9:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -170,7 +170,6 @@ Summer 2019
 Fall-Winter 2018-19
 All Divisions
 Premier A'
-Monday/Wednesday High B'
 Monday/Wednesday Mid B'
 Monday/Wednesday Low B'
 Monday C'
@@ -194,47 +193,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Sat Nov 28
-11	
-Toronto Tropics vs Toronto Raccoons on 2026-11-28 at 18:00
-Toronto Tropics
-	vs	
-Toronto Raccoons
-	
-T/F High C'
-	2 - 2	Sat Nov 28	6:00PM	Final	St. Mikes Arena		RS
-11	
-The Gents vs Schooners on 2026-11-28 at 19:00
-The Gents
-	vs	
-Schooners
-	
-T/F High C'
-		Sat Nov 28	7:00PM	In Progress	St. Mikes Arena		RS
-11	
-Team China vs Flying Camels on 2026-11-28 at 20:00
-Team China
-	vs	
-Flying Camels
-	
-W Mid C'
-		Sat Nov 28	8:00PM	Preview	St. Mikes Arena		RS
-11	
-Merv vs Surprise on 2026-11-28 at 21:00
-Merv
-	vs	
-Surprise
-	
-W Mid C'
-		Sat Nov 28	9:00PM	Preview	St. Mikes Arena		RS
-11	
-Hurricanes vs Sharks on 2026-11-28 at 22:00
-Hurricanes
-	vs	
-Sharks
-	
-W Mid C'
-		Sat Nov 28	10:00PM	Preview	St. Mikes Arena		RS
 Sun Nov 29
 11	
 Flying Fish vs Golden Knights on 2026-11-29 at 10:30
@@ -243,7 +201,7 @@ Flying Fish
 Golden Knights
 	
 T/F Low C'
-		Sun Nov 29	10:30AM	Preview	Upper Canada Colle		RS
+	4 - 6	Sun Nov 29	10:30AM	Final	Upper Canada Colle		RS
 11	
 Timber Tappers vs Blue Devils on 2026-11-29 at 11:30
 Timber Tappers
@@ -252,7 +210,7 @@ Blue Devils
 	
 T/F High C'
 T/F Mid C'
-		Sun Nov 29	11:30AM	Preview	Upper Canada Colle		RS
+	2 - 3	Sun Nov 29	11:30AM	Final	Upper Canada Colle		RS
 11	
 Galaxy Troopers vs KUHU Astronomias on 2026-11-29 at 12:30
 Galaxy Troopers
@@ -260,7 +218,7 @@ Galaxy Troopers
 KUHU Astronomias
 	
 T/F Mid C'
-		Sun Nov 29	12:30PM	Preview	Upper Canada Colle		RS
+	4 - 3	Sun Nov 29	12:30PM	Final	Upper Canada Colle		RS
 Mon Nov 30
 12	
 4 Lines vs PDIYM on 2026-11-30 at 20:00
@@ -287,14 +245,6 @@ Wolfpack
 M/W Mid B'
 		Mon Nov 30	9:00PM	Preview	St. Mikes Arena		RS
 12	
-Dukes of Gellington vs Hawdogs on 2026-11-30 at 22:00
-Dukes of Gellington
-	vs	
-Hawdogs
-	
-M/W Low B'
-		Mon Nov 30	10:00PM	Preview	St. Mikes Arena		RS
-12	
 Black Stokes vs Peter North Stars on 2026-11-30 at 22:00
 Black Stokes
 	vs	
@@ -302,6 +252,14 @@ Peter North Stars
 	
 Monday C'
 		Mon Nov 30	10:00PM	Preview	Mattamy Athletic C		RS
+12	
+Dukes of Gellington vs Hawdogs on 2026-11-30 at 22:00
+Dukes of Gellington
+	vs	
+Hawdogs
+	
+M/W Low B'
+		Mon Nov 30	10:00PM	Preview	St. Mikes Arena		RS
 12	
 Chiefs vs Busch Ice on 2026-11-30 at 22:30
 Chiefs
@@ -394,7 +352,7 @@ Hagel House
 	vs	
 Snus Rockets
 	
-M/W High B'
+M/W Mid B'
 		Wed Dec 2	8:00PM	Preview	St. Mikes Arena		RS
 12	
 The Verns vs Don Cherry's on 2026-12-02 at 21:00
@@ -527,14 +485,6 @@ Patty Kings
 T/F Low B'
 		Fri Dec 4	9:30PM	Preview	Upper Canada Colle		RS
 12	
-Schooners vs Boss Hoggs on 2026-12-04 at 22:00
-Schooners
-	vs	
-Boss Hoggs
-	
-T/F High C'
-		Fri Dec 4	10:00PM	Preview	Mattamy Athletic C		RS
-12	
 Barnacles vs Panthers on 2026-12-04 at 22:00
 Barnacles
 	vs	
@@ -542,6 +492,14 @@ Panthers
 	
 T/F Low B'
 		Fri Dec 4	10:00PM	Preview	Upper Canada Colle		RS
+12	
+Schooners vs Boss Hoggs on 2026-12-04 at 22:00
+Schooners
+	vs	
+Boss Hoggs
+	
+T/F High C'
+		Fri Dec 4	10:00PM	Preview	Mattamy Athletic C		RS
 12	
 Toronto Raccoons vs Black Ice on 2026-12-04 at 22:30
 Toronto Raccoons
@@ -683,14 +641,6 @@ M/W Mid B'
 		Mon Dec 7	10:30PM	Preview	Upper Canada Colle		RS
 Tue Dec 8
 13	
-Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
-Kraken Beers
-	vs	
-Registered Net Defenders
-	
-Tues High C'
-		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
-13	
 Fraser McLarens vs Cornwall Aces on 2026-12-08 at 22:30
 Fraser McLarens
 	vs	
@@ -698,6 +648,14 @@ Cornwall Aces
 	
 Tues High C'
 		Tue Dec 8	10:30PM	Preview	North Toronto Aren		RS
+13	
+Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
+Kraken Beers
+	vs	
+Registered Net Defenders
+	
+Tues High C'
+		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
 Wed Dec 9
 13	
 Dukes of Gellington vs Scrambled Legs on 2026-12-09 at 19:00
@@ -729,17 +687,10 @@ Wizards of Oss
 	vs	
 Warriors
 	
-M/W High B'
+A'
+M/W Mid B'
 		Wed Dec 9	10:00PM	Preview	St. Mikes Arena		RS
 Thu Dec 10
-13	
-Drill N Fill vs Snow Leopards on 2026-12-10 at 22:30
-Drill N Fill
-	vs	
-Snow Leopards
-	
-A'
-		Thu Dec 10	10:30PM	Preview	North Toronto Aren		RS
 13	
 Bri's Angels vs Shooters on 2026-12-10 at 22:30
 Bri's Angels
@@ -748,6 +699,14 @@ Shooters
 	
 A'
 		Thu Dec 10	10:30PM	Preview	Upper Canada Colle		RS
+13	
+Drill N Fill vs Snow Leopards on 2026-12-10 at 22:30
+Drill N Fill
+	vs	
+Snow Leopards
+	
+A'
+		Thu Dec 10	10:30PM	Preview	North Toronto Aren		RS
 Fri Dec 11
 13	
 The Darts HC vs Flying Fish on 2026-12-11 at 19:00
@@ -766,14 +725,6 @@ Toronto Rush
 T/F Low C'
 		Fri Dec 11	7:30PM	Preview	Upper Canada Colle		RS
 13	
-Flames vs Busch Leaguers on 2026-12-11 at 20:00
-Flames
-	vs	
-Busch Leaguers
-	
-T/F Low C'
-		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
-13	
 KUHU Astronomias vs Trashers on 2026-12-11 at 20:00
 KUHU Astronomias
 	vs	
@@ -781,6 +732,14 @@ Trashers
 	
 T/F Mid C'
 		Fri Dec 11	8:00PM	Preview	St. Mikes Arena		RS
+13	
+Flames vs Busch Leaguers on 2026-12-11 at 20:00
+Flames
+	vs	
+Busch Leaguers
+	
+T/F Low C'
+		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
 13	
 CoreFX vs Toronto Generals on 2026-12-11 at 20:30
 CoreFX
@@ -870,12 +829,6 @@ Merv
 	
 W Mid C'
 		Sat Dec 12	10:00PM	Preview	St. Mikes Arena		RS
-
-
-
-
-
-
 
 
 
