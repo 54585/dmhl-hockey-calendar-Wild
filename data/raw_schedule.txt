@@ -65,17 +65,17 @@ NOV
 4 Lines
 Pucks Deep
 8:00PM
-Zynboni
-Wolfpack
-9:00PM
 Pandas
 Tanks
 9:00PM
-Dukes
-Hawdogs
-10:00PM
+Zynboni
+Wolfpack
+9:00PM
 Stokes
 North Stars
+10:00PM
+Dukes
+Hawdogs
 10:00PM
 Chiefs
 Busch Ice
@@ -193,32 +193,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Sun Nov 29
-11	
-Flying Fish vs Golden Knights on 2026-11-29 at 10:30
-Flying Fish
-	vs	
-Golden Knights
-	
-T/F Low C'
-	4 - 6	Sun Nov 29	10:30AM	Final	Upper Canada Colle		RS
-11	
-Timber Tappers vs Blue Devils on 2026-11-29 at 11:30
-Timber Tappers
-	vs	
-Blue Devils
-	
-T/F High C'
-T/F Mid C'
-	2 - 3	Sun Nov 29	11:30AM	Final	Upper Canada Colle		RS
-11	
-Galaxy Troopers vs KUHU Astronomias on 2026-11-29 at 12:30
-Galaxy Troopers
-	vs	
-KUHU Astronomias
-	
-T/F Mid C'
-	4 - 3	Sun Nov 29	12:30PM	Final	Upper Canada Colle		RS
 Mon Nov 30
 12	
 4 Lines vs PDIYM on 2026-11-30 at 20:00
@@ -485,14 +459,6 @@ Patty Kings
 T/F Low B'
 		Fri Dec 4	9:30PM	Preview	Upper Canada Colle		RS
 12	
-Barnacles vs Panthers on 2026-12-04 at 22:00
-Barnacles
-	vs	
-Panthers
-	
-T/F Low B'
-		Fri Dec 4	10:00PM	Preview	Upper Canada Colle		RS
-12	
 Schooners vs Boss Hoggs on 2026-12-04 at 22:00
 Schooners
 	vs	
@@ -500,6 +466,14 @@ Boss Hoggs
 	
 T/F High C'
 		Fri Dec 4	10:00PM	Preview	Mattamy Athletic C		RS
+12	
+Barnacles vs Panthers on 2026-12-04 at 22:00
+Barnacles
+	vs	
+Panthers
+	
+T/F Low B'
+		Fri Dec 4	10:00PM	Preview	Upper Canada Colle		RS
 12	
 Toronto Raccoons vs Black Ice on 2026-12-04 at 22:30
 Toronto Raccoons
@@ -682,23 +656,14 @@ The Verns
 M/W Mid B'
 		Wed Dec 9	9:00PM	Preview	St. Mikes Arena		RS
 13	
-Wizards of Oss vs Warriors on 2026-12-09 at 22:00
-Wizards of Oss
+The Buckled Anglers vs Warriors on 2026-12-09 at 22:00
+The Buckled Anglers
 	vs	
 Warriors
 	
-A'
 M/W Mid B'
 		Wed Dec 9	10:00PM	Preview	St. Mikes Arena		RS
 Thu Dec 10
-13	
-Bri's Angels vs Shooters on 2026-12-10 at 22:30
-Bri's Angels
-	vs	
-Shooters
-	
-A'
-		Thu Dec 10	10:30PM	Preview	Upper Canada Colle		RS
 13	
 Drill N Fill vs Snow Leopards on 2026-12-10 at 22:30
 Drill N Fill
@@ -707,6 +672,14 @@ Snow Leopards
 	
 A'
 		Thu Dec 10	10:30PM	Preview	North Toronto Aren		RS
+13	
+Bri's Angels vs Shooters on 2026-12-10 at 22:30
+Bri's Angels
+	vs	
+Shooters
+	
+A'
+		Thu Dec 10	10:30PM	Preview	Upper Canada Colle		RS
 Fri Dec 11
 13	
 The Darts HC vs Flying Fish on 2026-12-11 at 19:00
@@ -829,6 +802,258 @@ Merv
 	
 W Mid C'
 		Sat Dec 12	10:00PM	Preview	St. Mikes Arena		RS
+Mon Dec 14
+14	
+Black Stokes vs The Tanks on 2026-12-14 at 20:00
+Black Stokes
+	vs	
+The Tanks
+	
+Monday C'
+		Mon Dec 14	8:00PM	Preview	St. Mikes Arena		RS
+14	
+Toronto No-Dekes vs Trash Pandas on 2026-12-14 at 21:00
+Toronto No-Dekes
+	vs	
+Trash Pandas
+	
+Monday C'
+		Mon Dec 14	9:00PM	Preview	St. Mikes Arena		RS
+14	
+Les Bahds vs Peter North Stars on 2026-12-14 at 22:00
+Les Bahds
+	vs	
+Peter North Stars
+	
+Monday C'
+		Mon Dec 14	10:00PM	Preview	St. Mikes Arena		RS
+14	
+Flying Pigs vs Micro Ducks on 2026-12-14 at 22:30
+Flying Pigs
+	vs	
+Micro Ducks
+	
+Tues Low B'
+		Mon Dec 14	10:30PM	Preview	Upper Canada Colle		RS
+Tue Dec 15
+14	
+Sgt. Rock vs Beef on 2026-12-15 at 20:00
+Sgt. Rock
+	vs	
+Beef
+	
+Tues High C'
+		Tue Dec 15	8:00PM	Preview	Varsity Arena		RS
+14	
+FYC vs Tail Chase Inc. on 2026-12-15 at 21:00
+FYC
+	vs	
+Tail Chase Inc.
+	
+Tues Low B'
+		Tue Dec 15	9:00PM	Preview	Varsity Arena		RS
+14	
+Solar Bears vs John Cenas on 2026-12-15 at 22:00
+Solar Bears
+	vs	
+John Cenas
+	
+Tues Low B'
+		Tue Dec 15	10:00PM	Preview	Varsity Arena		RS
+14	
+Sweatpants vs Tig Bitties on 2026-12-15 at 22:30
+Sweatpants
+	vs	
+Tig Bitties
+	
+Tues High C'
+		Tue Dec 15	10:30PM	Preview	Upper Canada Colle		RS
+14	
+No Doughty's vs Old Stars on 2026-12-15 at 22:30
+No Doughty's
+	vs	
+Old Stars
+	
+Tues High C'
+		Tue Dec 15	10:30PM	Preview	North Toronto Aren		RS
+Wed Dec 16
+14	
+Warriors vs John Cenas on 2026-12-16 at 19:00
+Warriors
+	vs	
+John Cenas
+	
+M/W Mid B'
+Tues Low B'
+		Wed Dec 16	7:00PM	Preview	St. Mikes Arena		RS
+14	
+Hagel House vs Snus Rockets on 2026-12-16 at 20:00
+Hagel House
+	vs	
+Snus Rockets
+	
+M/W Mid B'
+		Wed Dec 16	8:00PM	Preview	St. Mikes Arena		RS
+14	
+The Verns vs Zynboni on 2026-12-16 at 21:00
+The Verns
+	vs	
+Zynboni
+	
+M/W Mid B'
+		Wed Dec 16	9:00PM	Preview	St. Mikes Arena		RS
+14	
+Wolfpack vs The Buckled Anglers on 2026-12-16 at 22:00
+Wolfpack
+	vs	
+The Buckled Anglers
+	
+M/W Mid B'
+		Wed Dec 16	10:00PM	Preview	St. Mikes Arena		RS
+Thu Dec 17
+14	
+Moose vs KUHU Astronomias on 2026-12-17 at 22:30
+Moose
+	vs	
+KUHU Astronomias
+	
+T/F Mid C'
+		Thu Dec 17	10:30PM	Preview	North Toronto Aren		RS
+Fri Dec 18
+14	
+Double Doubles vs Rink Floyds on 2026-12-18 at 19:00
+Double Doubles
+	vs	
+Rink Floyds
+	
+T/F Mid C'
+		Fri Dec 18	7:00PM	Preview	St. Mikes Arena		RS
+14	
+Toronto St Hat-Tricks vs Suddenly Sickos on 2026-12-18 at 20:00
+Toronto St Hat-Tricks
+	vs	
+Suddenly Sickos
+	
+T/F Low B'
+		Fri Dec 18	8:00PM	Preview	Upper Canada Colle		RS
+14	
+EY KINGS vs Puxedos on 2026-12-18 at 20:00
+EY KINGS
+	vs	
+Puxedos
+	
+T/F Mid C'
+		Fri Dec 18	8:00PM	Preview	St. Mikes Arena		RS
+14	
+The Pine Trees vs Barnacles on 2026-12-18 at 21:00
+The Pine Trees
+	vs	
+Barnacles
+	
+T/F Low B'
+		Fri Dec 18	9:00PM	Preview	Upper Canada Colle		RS
+14	
+Galaxy Troopers vs Blue Devils on 2026-12-18 at 21:00
+Galaxy Troopers
+	vs	
+Blue Devils
+	
+T/F Mid C'
+		Fri Dec 18	9:00PM	Preview	St. Mikes Arena		RS
+14	
+Patty Kings vs Toronto Wild on 2026-12-18 at 21:30
+Patty Kings
+	vs	
+Toronto Wild
+	
+T/F Low B'
+		Fri Dec 18	9:30PM	Preview	Upper Canada Colle		RS
+14	
+Whalers vs Arctic Dolphins on 2026-12-18 at 22:00
+Whalers
+	vs	
+Arctic Dolphins
+	
+T/F Low B'
+		Fri Dec 18	10:00PM	Preview	Upper Canada Colle		RS
+14	
+Panthers vs Flying Sauce Passes on 2026-12-18 at 22:30
+Panthers
+	vs	
+Flying Sauce Passes
+	
+T/F Low B'
+		Fri Dec 18	10:30PM	Preview	Upper Canada Colle		RS
+Sat Dec 19
+14	
+Surprise vs Merv on 2026-12-19 at 18:00
+Surprise
+	vs	
+Merv
+	
+W Mid C'
+		Sat Dec 19	6:00PM	Preview	St. Mikes Arena		RS
+14	
+Petes vs Snow Leopards on 2026-12-19 at 19:00
+Petes
+	vs	
+Snow Leopards
+	
+A'
+		Sat Dec 19	7:00PM	Preview	St. Mikes Arena		RS
+14	
+Bri's Angels vs Wizards of Oss on 2026-12-19 at 20:00
+Bri's Angels
+	vs	
+Wizards of Oss
+	
+A'
+		Sat Dec 19	8:00PM	Preview	St. Mikes Arena		RS
+14	
+Team China vs Flying Camels on 2026-12-19 at 21:00
+Team China
+	vs	
+Flying Camels
+	
+W Mid C'
+		Sat Dec 19	9:00PM	Preview	St. Mikes Arena		RS
+14	
+Hurricanes vs Sharks on 2026-12-19 at 22:00
+Hurricanes
+	vs	
+Sharks
+	
+W Mid C'
+		Sat Dec 19	10:00PM	Preview	St. Mikes Arena		RS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
