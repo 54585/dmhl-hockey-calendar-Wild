@@ -59,6 +59,15 @@ def parse_explicit_game_time(text):
         return None, None
     return m.group(1), f"{int(m.group(2)):02d}:{int(m.group(3)):02d}"
 
+def parse_location(text):
+    for part in [x.strip() for x in text.split("|") if x.strip()]:
+        m = re.search(r"\bPreview\s+(.+?)(?:\s+RS)?$", part, re.I)
+        if m:
+            value = normalize_text(m.group(1))
+            if value and value.lower() not in {"preview"}:
+                return value
+    return None
+
 def parse_opponent(text):
     t=normalize_text(text); team=re.escape(TEAM)
     m=re.search(rf"\b([^|]+?)\s+vs\s+{team}\b",t,re.I)
@@ -118,11 +127,12 @@ async def collect():
         tm=parse_time(window)
         tv=explicit_time or (f"{tm[0]:02d}:{tm[1]:02d}" if tm else None)
         opp=parse_opponent(window)
+        location=parse_location(window)
         hint=next((x for x in window_lines if TEAM.lower() in x.lower()),window[:200])
         for d in dates:
             date=d.strftime("%Y-%m-%d")
             gid=make_game_id(TEAM,opp,hint,date,tv)
-            games[gid]={"game_id":gid,"team":TEAM,"date":date,"time":tv,"opponent":opp,"source_text":window[:1200]}
+            games[gid]={"game_id":gid,"team":TEAM,"date":date,"time":tv,"opponent":opp,"location":location,"source_text":window[:1200]}
 
     prior={}
     if HISTORY.exists():
@@ -132,7 +142,7 @@ async def collect():
         p=prior.get(gid,{})
         g["first_seen"]=p.get("first_seen",now.isoformat())
         g["last_seen"]=now.isoformat()
-        prior[gid]={"team":TEAM,"opponent":g.get("opponent"),"date":g["date"],"time":g.get("time"),"first_seen":g["first_seen"],"last_seen":g["last_seen"]}
+        prior[gid]={"team":TEAM,"opponent":g.get("opponent"),"location":g.get("location"),"date":g["date"],"time":g.get("time"),"first_seen":g["first_seen"],"last_seen":g["last_seen"]}
 
     ordered=sorted(games.values(),key=lambda g:(g["date"],g.get("time") or "",g.get("opponent") or ""))
     HISTORY.parent.mkdir(parents=True,exist_ok=True)
