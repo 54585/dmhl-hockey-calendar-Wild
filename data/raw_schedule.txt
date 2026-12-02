@@ -1,36 +1,8 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-SUN
-NOV
-29
-Tappers
-2
-Devils
-3
-FINAL
-Troopers
-4
-KUHU
-3
-FINAL
 MON
 NOV
 30
-4 Lines
-4
-Pucks Deep
-1
-FINAL
-Pandas
-5
-Tanks
-2
-FINAL
-Zynboni
-5
-Wolfpack
-4
-FINAL
 Dukes
 4
 Hawdogs
@@ -55,25 +27,35 @@ TUE
 DEC
 1
 Bears
-3
+12
 Pigs
-1
-1ST
+6
+FINAL
 Old Stars
+6
 Bitties
-8:00PM
+4
+FINAL
 FYC
+7
 Sweatpants
-9:00PM
+1
+FINAL
 Tail Chase
+1
 Ducks
-10:00PM
+3
+FINAL
 No Doughty's
+1
 Beef
-10:30PM
+4
+FINAL
 Rock
+1
 Cenas
-11:00PM
+3
+FINAL
 WED
 DEC
 2
@@ -122,12 +104,27 @@ Roc Pile
 Knights
 Blues
 7:30PM
-Darts HC
-Blackholes
-8:00PM
 D' D's
 Puxedos
 8:00PM
+Darts HC
+Blackholes
+8:00PM
+Whalers
+Wild
+8:30PM
+CS3PO's
+Jazz
+9:00PM
+Troopers
+Trashers
+9:00PM
+Sickos
+Patty Kings
+9:30PM
+Barnacles
+Panthers
+10:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -191,59 +188,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Tue Dec 1
-12	
-Solar Bears vs Flying Pigs on 2026-12-01 at 19:00
-Solar Bears
-	vs	
-Flying Pigs
-	
-Tues Low B'
-		Tue Dec 1	7:00PM	In Progress	Mattamy Athletic C		RS
-12	
-Old Stars vs Tig Bitties on 2026-12-01 at 20:00
-Old Stars
-	vs	
-Tig Bitties
-	
-Tues High C'
-		Tue Dec 1	8:00PM	Preview	Mattamy Athletic C		RS
-12	
-FYC vs Sweatpants on 2026-12-01 at 21:00
-FYC
-	vs	
-Sweatpants
-	
-Tues Low B'
-Tues High C'
-		Tue Dec 1	9:00PM	Preview	Mattamy Athletic C		RS
-Cross Over Game
-12	
-Tail Chase Inc. vs Micro Ducks on 2026-12-01 at 22:00
-Tail Chase Inc.
-	vs	
-Micro Ducks
-	
-Tues Low B'
-		Tue Dec 1	10:00PM	Preview	Mattamy Athletic C		RS
-12	
-No Doughty's vs Beef on 2026-12-01 at 22:30
-No Doughty's
-	vs	
-Beef
-	
-Tues High C'
-		Tue Dec 1	10:30PM	Preview	Upper Canada Colle		RS
-12	
-Sgt. Rock vs John Cenas on 2026-12-01 at 23:00
-Sgt. Rock
-	vs	
-John Cenas
-	
-Tues High C'
-Tues Low B'
-		Tue Dec 1	11:00PM	Preview	Mattamy Athletic C		RS
-Cross Over Game
 Wed Dec 2
 12	
 Scrambled Legs vs Flat-Earthers on 2026-12-02 at 18:00
@@ -352,14 +296,6 @@ Blues
 T/F Low C'
 		Fri Dec 4	7:30PM	Preview	Upper Canada Colle		RS
 12	
-The Darts HC vs Blackholes on 2026-12-04 at 20:00
-The Darts HC
-	vs	
-Blackholes
-	
-T/F Low C'
-		Fri Dec 4	8:00PM	Preview	Upper Canada Colle		RS
-12	
 Double Doubles vs Puxedos on 2026-12-04 at 20:00
 Double Doubles
 	vs	
@@ -367,6 +303,14 @@ Puxedos
 	
 T/F Mid C'
 		Fri Dec 4	8:00PM	Preview	Mattamy Athletic C		RS
+12	
+The Darts HC vs Blackholes on 2026-12-04 at 20:00
+The Darts HC
+	vs	
+Blackholes
+	
+T/F Low C'
+		Fri Dec 4	8:00PM	Preview	Upper Canada Colle		RS
 12	
 Whalers vs Toronto Wild on 2026-12-04 at 20:30
 Whalers
@@ -376,14 +320,6 @@ Toronto Wild
 T/F Low B'
 		Fri Dec 4	8:30PM	Preview	Upper Canada Colle		RS
 12	
-Galaxy Troopers vs Trashers on 2026-12-04 at 21:00
-Galaxy Troopers
-	vs	
-Trashers
-	
-T/F Mid C'
-		Fri Dec 4	9:00PM	Preview	Mattamy Athletic C		RS
-12	
 CS3PO's vs Jazz on 2026-12-04 at 21:00
 CS3PO's
 	vs	
@@ -391,6 +327,14 @@ Jazz
 	
 T/F Mid C'
 		Fri Dec 4	9:00PM	Preview	Upper Canada Colle		RS
+12	
+Galaxy Troopers vs Trashers on 2026-12-04 at 21:00
+Galaxy Troopers
+	vs	
+Trashers
+	
+T/F Mid C'
+		Fri Dec 4	9:00PM	Preview	Mattamy Athletic C		RS
 12	
 Suddenly Sickos vs Patty Kings on 2026-12-04 at 21:30
 Suddenly Sickos
@@ -400,14 +344,6 @@ Patty Kings
 T/F Low B'
 		Fri Dec 4	9:30PM	Preview	Upper Canada Colle		RS
 12	
-Schooners vs Boss Hoggs on 2026-12-04 at 22:00
-Schooners
-	vs	
-Boss Hoggs
-	
-T/F High C'
-		Fri Dec 4	10:00PM	Preview	Mattamy Athletic C		RS
-12	
 Barnacles vs Panthers on 2026-12-04 at 22:00
 Barnacles
 	vs	
@@ -415,6 +351,14 @@ Panthers
 	
 T/F Low B'
 		Fri Dec 4	10:00PM	Preview	Upper Canada Colle		RS
+12	
+Schooners vs Boss Hoggs on 2026-12-04 at 22:00
+Schooners
+	vs	
+Boss Hoggs
+	
+T/F High C'
+		Fri Dec 4	10:00PM	Preview	Mattamy Athletic C		RS
 12	
 Toronto Raccoons vs Black Ice on 2026-12-04 at 22:30
 Toronto Raccoons
@@ -556,14 +500,6 @@ M/W Mid B'
 		Mon Dec 7	10:30PM	Preview	Upper Canada Colle		RS
 Tue Dec 8
 13	
-Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
-Kraken Beers
-	vs	
-Registered Net Defenders
-	
-Tues High C'
-		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
-13	
 Fraser McLarens vs Cornwall Aces on 2026-12-08 at 22:30
 Fraser McLarens
 	vs	
@@ -571,6 +507,14 @@ Cornwall Aces
 	
 Tues High C'
 		Tue Dec 8	10:30PM	Preview	North Toronto Aren		RS
+13	
+Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
+Kraken Beers
+	vs	
+Registered Net Defenders
+	
+Tues High C'
+		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
 Wed Dec 9
 13	
 Dukes of Gellington vs Scrambled Legs on 2026-12-09 at 19:00
@@ -966,15 +910,6 @@ Sharks
 	
 W Mid C'
 		Sat Dec 19	10:00PM	Preview	St. Mikes Arena		RS
-
-
-
-
-
-
-
-
-
 
 
 

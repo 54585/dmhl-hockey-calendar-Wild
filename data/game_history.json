@@ -4,11 +4,11 @@
     "ff5e360f3318e3b88a4b": {
       "team": "Toronto Wild",
       "opponent": "Whalers",
-      "location": "Mattamy Athletic C",
+      "location": "Upper Canada Colle",
       "date": "2026-12-04",
       "time": "20:30",
       "first_seen": "2026-11-29T15:39:03.147079-05:00",
-      "last_seen": "2026-12-01T19:15:21.469782-05:00"
+      "last_seen": "2026-12-02T04:59:25.275417-05:00"
     },
     "c19188ad5262c8dbdcbf": {
       "team": "Toronto Wild",
@@ -17,7 +17,7 @@
       "date": "2026-12-18",
       "time": "21:30",
       "first_seen": "2026-11-30T19:52:12.492773-05:00",
-      "last_seen": "2026-12-01T19:15:21.469782-05:00"
+      "last_seen": "2026-12-02T04:59:25.275417-05:00"
     }
   }
 }
