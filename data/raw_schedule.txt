@@ -1,36 +1,8 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-MON
-NOV
-30
-Dukes
-4
-Hawdogs
-2
-FINAL
-Stokes
-4
-North Stars
-3
-FINAL
-Chiefs
-5
-Busch Ice
-4
-FINAL
-Bahds
-2
-No-Dekes
-2
-FINAL
 TUE
 DEC
 1
-Bears
-12
-Pigs
-6
-FINAL
 Old Stars
 6
 Bitties
@@ -60,20 +32,30 @@ WED
 DEC
 2
 Legs
+5
 Earthers
-6:00PM
+4
+FINAL
 Muffin Men
+2
 Sahara
-7:00PM
+1
+FINAL
 Hagel House
+5
 Rockets
-8:00PM
+3
+FINAL
 Verns
+2
 Cherry's
-9:00PM
+1
+FINAL
 Finishers
+2
 Anglers
-10:00PM
+5
+3RD
 THU
 DEC
 3
@@ -104,20 +86,20 @@ Roc Pile
 Knights
 Blues
 7:30PM
-D' D's
-Puxedos
-8:00PM
 Darts HC
 Blackholes
+8:00PM
+D' D's
+Puxedos
 8:00PM
 Whalers
 Wild
 8:30PM
-CS3PO's
-Jazz
-9:00PM
 Troopers
 Trashers
+9:00PM
+CS3PO's
+Jazz
 9:00PM
 Sickos
 Patty Kings
@@ -125,6 +107,24 @@ Patty Kings
 Barnacles
 Panthers
 10:00PM
+Schooners
+Hoggs
+10:00PM
+Raccoons
+Black Ice
+10:30PM
+Quail
+Tappers
+11:00PM
+SAT
+DEC
+5
+Surprise
+Team China
+6:00PM
+Cataracts
+Nordiques
+7:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -188,47 +188,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Wed Dec 2
-12	
-Scrambled Legs vs Flat-Earthers on 2026-12-02 at 18:00
-Scrambled Legs
-	vs	
-Flat-Earthers
-	
-M/W Low B'
-		Wed Dec 2	6:00PM	Preview	Mattamy Athletic C		RS
-12	
-Muffin Men vs The Sahara on 2026-12-02 at 19:00
-Muffin Men
-	vs	
-The Sahara
-	
-M/W Low B'
-		Wed Dec 2	7:00PM	Preview	St. Mikes Arena		RS
-12	
-Hagel House vs Snus Rockets on 2026-12-02 at 20:00
-Hagel House
-	vs	
-Snus Rockets
-	
-M/W Mid B'
-		Wed Dec 2	8:00PM	Preview	St. Mikes Arena		RS
-12	
-The Verns vs Don Cherry's on 2026-12-02 at 21:00
-The Verns
-	vs	
-Don Cherry's
-	
-M/W Mid B'
-		Wed Dec 2	9:00PM	Preview	St. Mikes Arena		RS
-12	
-Quick Finishers vs The Buckled Anglers on 2026-12-02 at 22:00
-Quick Finishers
-	vs	
-The Buckled Anglers
-	
-M/W Mid B'
-		Wed Dec 2	10:00PM	Preview	St. Mikes Arena		RS
 Thu Dec 3
 12	
 Slappers vs Toronto Generals on 2026-12-03 at 20:00
@@ -320,14 +279,6 @@ Toronto Wild
 T/F Low B'
 		Fri Dec 4	8:30PM	Preview	Upper Canada Colle		RS
 12	
-CS3PO's vs Jazz on 2026-12-04 at 21:00
-CS3PO's
-	vs	
-Jazz
-	
-T/F Mid C'
-		Fri Dec 4	9:00PM	Preview	Upper Canada Colle		RS
-12	
 Galaxy Troopers vs Trashers on 2026-12-04 at 21:00
 Galaxy Troopers
 	vs	
@@ -335,6 +286,14 @@ Trashers
 	
 T/F Mid C'
 		Fri Dec 4	9:00PM	Preview	Mattamy Athletic C		RS
+12	
+CS3PO's vs Jazz on 2026-12-04 at 21:00
+CS3PO's
+	vs	
+Jazz
+	
+T/F Mid C'
+		Fri Dec 4	9:00PM	Preview	Upper Canada Colle		RS
 12	
 Suddenly Sickos vs Patty Kings on 2026-12-04 at 21:30
 Suddenly Sickos
@@ -910,12 +869,6 @@ Sharks
 	
 W Mid C'
 		Sat Dec 19	10:00PM	Preview	St. Mikes Arena		RS
-
-
-
-
-
-
 
 
 
