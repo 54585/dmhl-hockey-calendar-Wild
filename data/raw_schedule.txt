@@ -1,103 +1,58 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-WED
-DEC
-2
-Legs
-5
-Earthers
-4
-FINAL
-Muffin Men
-2
-Sahara
-1
-FINAL
-Hagel House
-5
-Rockets
-3
-FINAL
-Verns
-2
-Cherry's
-1
-FINAL
-Finishers
-2
-Anglers
-5
-FINAL
-THU
-DEC
-3
-Slappers
-6
-Generals
-1
-FINAL
-Leopards
-2
-Shooters
-8
-FINAL
-Sauce
-4
-Dolphins
-4
-FINAL
-Zamboneurs
-2
-EY KINGS
-4
-FINAL
-Seagulls
-5
-Moose
-1
-3RD
 FRI
 DEC
 4
-District 5
-Flames
-6:00PM
-KUHU
-Roc Pile
-7:00PM
-Knights
-Blues
-7:30PM
-Darts HC
-Blackholes
-8:00PM
 D' D's
+3
 Puxedos
-8:00PM
+1
+FINAL
+Darts HC
+2
+Blackholes
+2
+FINAL
 Whalers
+7
 Wild
-8:30PM
-Troopers
-Trashers
-9:00PM
+0
+FINAL
 CS3PO's
+3
 Jazz
-9:00PM
+2
+FINAL
+Troopers
+3
+Trashers
+3
+FINAL
 Sickos
+2
 Patty Kings
-9:30PM
+2
+FINAL
 Barnacles
+2
 Panthers
-10:00PM
+5
+FINAL
 Schooners
+2
 Hoggs
-10:00PM
+3
+FINAL
 Raccoons
+5
 Black Ice
-10:30PM
+1
+FINAL
 Quail
+3
 Tappers
-11:00PM
+7
+FINAL
 SAT
 DEC
 5
@@ -125,6 +80,54 @@ Drill N Fill
 Dusters
 Petes
 11:30AM
+AC
+Angels
+12:30PM
+B' Leaguers
+Rush
+1:30PM
+Hat-Tricks
+Pine Trees
+9:00PM
+Devils
+Rink Floyds
+10:00PM
+MON
+DEC
+7
+Earthers
+Hawdogs
+8:00PM
+Sahara
+Pucks Deep
+9:00PM
+Muffin Men
+4 Lines
+10:00PM
+Cherry's
+Chiefs
+10:30PM
+TUE
+DEC
+8
+McLarens
+Aces
+10:30PM
+Kraken Beers
+Defenders
+10:30PM
+WED
+DEC
+9
+Dukes
+Legs
+7:00PM
+Wolfpack
+Finishers
+8:00PM
+Busch Ice
+Verns
+9:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -188,111 +191,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Fri Dec 4
-12	
-District 5 vs Flames on 2026-12-04 at 18:00
-District 5
-	vs	
-Flames
-	
-T/F Low C'
-		Fri Dec 4	6:00PM	Preview	Mattamy Athletic C		RS
-12	
-KUHU Astronomias vs Da Roc Pile on 2026-12-04 at 19:00
-KUHU Astronomias
-	vs	
-Da Roc Pile
-	
-T/F Mid C'
-		Fri Dec 4	7:00PM	Preview	Mattamy Athletic C		RS
-12	
-Golden Knights vs Blues on 2026-12-04 at 19:30
-Golden Knights
-	vs	
-Blues
-	
-T/F Low C'
-		Fri Dec 4	7:30PM	Preview	Upper Canada Colle		RS
-12	
-Double Doubles vs Puxedos on 2026-12-04 at 20:00
-Double Doubles
-	vs	
-Puxedos
-	
-T/F Mid C'
-		Fri Dec 4	8:00PM	Preview	Mattamy Athletic C		RS
-12	
-The Darts HC vs Blackholes on 2026-12-04 at 20:00
-The Darts HC
-	vs	
-Blackholes
-	
-T/F Low C'
-		Fri Dec 4	8:00PM	Preview	Upper Canada Colle		RS
-12	
-Whalers vs Toronto Wild on 2026-12-04 at 20:30
-Whalers
-	vs	
-Toronto Wild
-	
-T/F Low B'
-		Fri Dec 4	8:30PM	Preview	Upper Canada Colle		RS
-12	
-Galaxy Troopers vs Trashers on 2026-12-04 at 21:00
-Galaxy Troopers
-	vs	
-Trashers
-	
-T/F Mid C'
-		Fri Dec 4	9:00PM	Preview	Mattamy Athletic C		RS
-12	
-CS3PO's vs Jazz on 2026-12-04 at 21:00
-CS3PO's
-	vs	
-Jazz
-	
-T/F Mid C'
-		Fri Dec 4	9:00PM	Preview	Upper Canada Colle		RS
-12	
-Suddenly Sickos vs Patty Kings on 2026-12-04 at 21:30
-Suddenly Sickos
-	vs	
-Patty Kings
-	
-T/F Low B'
-		Fri Dec 4	9:30PM	Preview	Upper Canada Colle		RS
-12	
-Barnacles vs Panthers on 2026-12-04 at 22:00
-Barnacles
-	vs	
-Panthers
-	
-T/F Low B'
-		Fri Dec 4	10:00PM	Preview	Upper Canada Colle		RS
-12	
-Schooners vs Boss Hoggs on 2026-12-04 at 22:00
-Schooners
-	vs	
-Boss Hoggs
-	
-T/F High C'
-		Fri Dec 4	10:00PM	Preview	Mattamy Athletic C		RS
-12	
-Toronto Raccoons vs Black Ice on 2026-12-04 at 22:30
-Toronto Raccoons
-	vs	
-Black Ice
-	
-T/F High C'
-		Fri Dec 4	10:30PM	Preview	Upper Canada Colle		RS
-12	
-Fighting Quail vs Timber Tappers on 2026-12-04 at 23:00
-Fighting Quail
-	vs	
-Timber Tappers
-	
-T/F High C'
-		Fri Dec 4	11:00PM	Preview	Mattamy Athletic C		RS
 Sat Dec 5
 12	
 Surprise vs Team China on 2026-12-05 at 18:00
@@ -468,14 +366,6 @@ M/W Mid B'
 		Wed Dec 9	10:00PM	Preview	St. Mikes Arena		RS
 Thu Dec 10
 13	
-Drill N Fill vs Snow Leopards on 2026-12-10 at 22:30
-Drill N Fill
-	vs	
-Snow Leopards
-	
-A'
-		Thu Dec 10	10:30PM	Preview	North Toronto Aren		RS
-13	
 Bri's Angels vs Shooters on 2026-12-10 at 22:30
 Bri's Angels
 	vs	
@@ -483,6 +373,14 @@ Shooters
 	
 A'
 		Thu Dec 10	10:30PM	Preview	Upper Canada Colle		RS
+13	
+Drill N Fill vs Snow Leopards on 2026-12-10 at 22:30
+Drill N Fill
+	vs	
+Snow Leopards
+	
+A'
+		Thu Dec 10	10:30PM	Preview	North Toronto Aren		RS
 Fri Dec 11
 13	
 The Darts HC vs Flying Fish on 2026-12-11 at 19:00
@@ -501,14 +399,6 @@ Toronto Rush
 T/F Low C'
 		Fri Dec 11	7:30PM	Preview	Upper Canada Colle		RS
 13	
-KUHU Astronomias vs Trashers on 2026-12-11 at 20:00
-KUHU Astronomias
-	vs	
-Trashers
-	
-T/F Mid C'
-		Fri Dec 11	8:00PM	Preview	St. Mikes Arena		RS
-13	
 Flames vs Busch Leaguers on 2026-12-11 at 20:00
 Flames
 	vs	
@@ -516,6 +406,14 @@ Busch Leaguers
 	
 T/F Low C'
 		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
+13	
+KUHU Astronomias vs Trashers on 2026-12-11 at 20:00
+KUHU Astronomias
+	vs	
+Trashers
+	
+T/F Mid C'
+		Fri Dec 11	8:00PM	Preview	St. Mikes Arena		RS
 13	
 CoreFX vs Toronto Generals on 2026-12-11 at 20:30
 CoreFX
@@ -525,14 +423,6 @@ Toronto Generals
 A'
 		Fri Dec 11	8:30PM	Preview	Upper Canada Colle		RS
 13	
-Moose vs CS3PO's on 2026-12-11 at 21:00
-Moose
-	vs	
-CS3PO's
-	
-T/F Mid C'
-		Fri Dec 11	9:00PM	Preview	St. Mikes Arena		RS
-13	
 Da Roc Pile vs Seagulls on 2026-12-11 at 21:00
 Da Roc Pile
 	vs	
@@ -540,6 +430,14 @@ Seagulls
 	
 T/F Mid C'
 		Fri Dec 11	9:00PM	Preview	Upper Canada Colle		RS
+13	
+Moose vs CS3PO's on 2026-12-11 at 21:00
+Moose
+	vs	
+CS3PO's
+	
+T/F Mid C'
+		Fri Dec 11	9:00PM	Preview	St. Mikes Arena		RS
 13	
 Zamboneurs vs Jazz on 2026-12-11 at 21:30
 Zamboneurs
@@ -854,14 +752,6 @@ The Sahara
 M/W Low B'
 		Mon Dec 21	9:00PM	Preview	St. Mikes Arena		RS
 15	
-Scrambled Legs vs Hawdogs on 2026-12-21 at 22:00
-Scrambled Legs
-	vs	
-Hawdogs
-	
-M/W Low B'
-		Mon Dec 21	10:00PM	Preview	St. Mikes Arena		RS
-15	
 Trash Pandas vs Black Stokes on 2026-12-21 at 22:00
 Trash Pandas
 	vs	
@@ -869,6 +759,14 @@ Black Stokes
 	
 Monday C'
 		Mon Dec 21	10:00PM	Preview	Mattamy Athletic C		RS
+15	
+Scrambled Legs vs Hawdogs on 2026-12-21 at 22:00
+Scrambled Legs
+	vs	
+Hawdogs
+	
+M/W Low B'
+		Mon Dec 21	10:00PM	Preview	St. Mikes Arena		RS
 15	
 Flat-Earthers vs Dukes of Gellington on 2026-12-21 at 22:30
 Flat-Earthers
@@ -1020,20 +918,6 @@ Grand Falls Cataracts
 	
 T/F High C'
 		Sun Dec 27	10:00PM	Preview	Mattamy Athletic C		RS
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
