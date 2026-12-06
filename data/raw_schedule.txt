@@ -3,51 +3,6 @@ Use your left and right arrow keys to move from game to game. Press enter to ope
 FRI
 DEC
 4
-D' D's
-3
-Puxedos
-1
-FINAL
-Darts HC
-2
-Blackholes
-2
-FINAL
-Whalers
-7
-Wild
-0
-FINAL
-CS3PO's
-3
-Jazz
-2
-FINAL
-Troopers
-3
-Trashers
-3
-FINAL
-Sickos
-2
-Patty Kings
-2
-FINAL
-Barnacles
-2
-Panthers
-5
-FINAL
-Schooners
-2
-Hoggs
-3
-FINAL
-Raccoons
-5
-Black Ice
-1
-FINAL
 Quail
 3
 Tappers
@@ -57,35 +12,53 @@ SAT
 DEC
 5
 Surprise
+5
 Team China
-6:00PM
+2
+FINAL
 Cataracts
+6
 Nordiques
-7:00PM
+1
+FINAL
 Gents
+7
 Tropics
-8:00PM
+4
+FINAL
 Camels
+4
 Sharks
-9:00PM
+4
+FINAL
 Merv
+5
 Hurricanes
-10:00PM
+4
+FINAL
 SUN
 DEC
 6
 CoreFX
+7
 Drill N Fill
-10:30AM
+3
+FINAL
 Dusters
+1
 Petes
-11:30AM
+1
+FINAL
 AC
+6
 Angels
-12:30PM
+4
+FINAL
 B' Leaguers
+4
 Rush
-1:30PM
+1
+FINAL
 Hat-Tricks
 Pine Trees
 9:00PM
@@ -110,11 +83,11 @@ Chiefs
 TUE
 DEC
 8
-McLarens
-Aces
-10:30PM
 Kraken Beers
 Defenders
+10:30PM
+McLarens
+Aces
 10:30PM
 WED
 DEC
@@ -127,6 +100,39 @@ Finishers
 8:00PM
 Busch Ice
 Verns
+9:00PM
+Anglers
+Warriors
+10:00PM
+THU
+DEC
+10
+Drill N Fill
+Leopards
+10:30PM
+Angels
+Shooters
+10:30PM
+FRI
+DEC
+11
+Darts HC
+Flying Fish
+7:00PM
+Blues
+Rush
+7:30PM
+KUHU
+Trashers
+8:00PM
+Flames
+B' Leaguers
+8:00PM
+CoreFX
+Generals
+8:30PM
+Roc Pile
+Seagulls
 9:00PM
 opens in new window
 HOME
@@ -191,47 +197,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Sat Dec 5
-12	
-Surprise vs Team China on 2026-12-05 at 18:00
-Surprise
-	vs	
-Team China
-	
-W Mid C'
-		Sat Dec 5	6:00PM	Preview	St. Mikes Arena		RS
-12	
-Grand Falls Cataracts vs Nordiques on 2026-12-05 at 19:00
-Grand Falls Cataracts
-	vs	
-Nordiques
-	
-T/F High C'
-		Sat Dec 5	7:00PM	Preview	St. Mikes Arena		RS
-12	
-The Gents vs Toronto Tropics on 2026-12-05 at 20:00
-The Gents
-	vs	
-Toronto Tropics
-	
-T/F High C'
-		Sat Dec 5	8:00PM	Preview	St. Mikes Arena		RS
-12	
-Flying Camels vs Sharks on 2026-12-05 at 21:00
-Flying Camels
-	vs	
-Sharks
-	
-W Mid C'
-		Sat Dec 5	9:00PM	Preview	St. Mikes Arena		RS
-12	
-Merv vs Hurricanes on 2026-12-05 at 22:00
-Merv
-	vs	
-Hurricanes
-	
-W Mid C'
-		Sat Dec 5	10:00PM	Preview	St. Mikes Arena		RS
 Sun Dec 6
 12	
 CoreFX vs Drill N Fill on 2026-12-06 at 10:30
@@ -240,7 +205,7 @@ CoreFX
 Drill N Fill
 	
 A'
-		Sun Dec 6	10:30AM	Preview	Upper Canada Colle		RS
+	7 - 3	Sun Dec 6	10:30AM	Final	Upper Canada Colle		RS
 12	
 Dusters vs Petes on 2026-12-06 at 11:30
 Dusters
@@ -248,7 +213,7 @@ Dusters
 Petes
 	
 A'
-		Sun Dec 6	11:30AM	Preview	Upper Canada Colle		RS
+	1 - 1	Sun Dec 6	11:30AM	Final	Upper Canada Colle		RS
 12	
 Athlete's Care vs Bri's Angels on 2026-12-06 at 12:30
 Athlete's Care
@@ -256,7 +221,7 @@ Athlete's Care
 Bri's Angels
 	
 A'
-		Sun Dec 6	12:30PM	Preview	Upper Canada Colle		RS
+	6 - 4	Sun Dec 6	12:30PM	Final	Upper Canada Colle		RS
 12	
 Busch Leaguers vs Toronto Rush on 2026-12-06 at 13:30
 Busch Leaguers
@@ -264,7 +229,7 @@ Busch Leaguers
 Toronto Rush
 	
 T/F Low C'
-		Sun Dec 6	1:30PM	Preview	Upper Canada Colle		RS
+	4 - 1	Sun Dec 6	1:30PM	Final	Upper Canada Colle		RS
 12	
 Toronto St Hat-Tricks vs The Pine Trees on 2026-12-06 at 21:00
 Toronto St Hat-Tricks
@@ -316,14 +281,6 @@ M/W Mid B'
 		Mon Dec 7	10:30PM	Preview	Upper Canada Colle		RS
 Tue Dec 8
 13	
-Fraser McLarens vs Cornwall Aces on 2026-12-08 at 22:30
-Fraser McLarens
-	vs	
-Cornwall Aces
-	
-Tues High C'
-		Tue Dec 8	10:30PM	Preview	North Toronto Aren		RS
-13	
 Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
 Kraken Beers
 	vs	
@@ -331,6 +288,14 @@ Registered Net Defenders
 	
 Tues High C'
 		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
+13	
+Fraser McLarens vs Cornwall Aces on 2026-12-08 at 22:30
+Fraser McLarens
+	vs	
+Cornwall Aces
+	
+Tues High C'
+		Tue Dec 8	10:30PM	Preview	North Toronto Aren		RS
 Wed Dec 9
 13	
 Dukes of Gellington vs Scrambled Legs on 2026-12-09 at 19:00
@@ -366,14 +331,6 @@ M/W Mid B'
 		Wed Dec 9	10:00PM	Preview	St. Mikes Arena		RS
 Thu Dec 10
 13	
-Bri's Angels vs Shooters on 2026-12-10 at 22:30
-Bri's Angels
-	vs	
-Shooters
-	
-A'
-		Thu Dec 10	10:30PM	Preview	Upper Canada Colle		RS
-13	
 Drill N Fill vs Snow Leopards on 2026-12-10 at 22:30
 Drill N Fill
 	vs	
@@ -381,6 +338,14 @@ Snow Leopards
 	
 A'
 		Thu Dec 10	10:30PM	Preview	North Toronto Aren		RS
+13	
+Bri's Angels vs Shooters on 2026-12-10 at 22:30
+Bri's Angels
+	vs	
+Shooters
+	
+A'
+		Thu Dec 10	10:30PM	Preview	Upper Canada Colle		RS
 Fri Dec 11
 13	
 The Darts HC vs Flying Fish on 2026-12-11 at 19:00
@@ -399,14 +364,6 @@ Toronto Rush
 T/F Low C'
 		Fri Dec 11	7:30PM	Preview	Upper Canada Colle		RS
 13	
-Flames vs Busch Leaguers on 2026-12-11 at 20:00
-Flames
-	vs	
-Busch Leaguers
-	
-T/F Low C'
-		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
-13	
 KUHU Astronomias vs Trashers on 2026-12-11 at 20:00
 KUHU Astronomias
 	vs	
@@ -414,6 +371,14 @@ Trashers
 	
 T/F Mid C'
 		Fri Dec 11	8:00PM	Preview	St. Mikes Arena		RS
+13	
+Flames vs Busch Leaguers on 2026-12-11 at 20:00
+Flames
+	vs	
+Busch Leaguers
+	
+T/F Low C'
+		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
 13	
 CoreFX vs Toronto Generals on 2026-12-11 at 20:30
 CoreFX
@@ -562,14 +527,6 @@ John Cenas
 Tues Low B'
 		Tue Dec 15	10:00PM	Preview	Varsity Arena		RS
 14	
-Sweatpants vs Tig Bitties on 2026-12-15 at 22:30
-Sweatpants
-	vs	
-Tig Bitties
-	
-Tues High C'
-		Tue Dec 15	10:30PM	Preview	Upper Canada Colle		RS
-14	
 No Doughty's vs Old Stars on 2026-12-15 at 22:30
 No Doughty's
 	vs	
@@ -577,6 +534,14 @@ Old Stars
 	
 Tues High C'
 		Tue Dec 15	10:30PM	Preview	North Toronto Aren		RS
+14	
+Sweatpants vs Tig Bitties on 2026-12-15 at 22:30
+Sweatpants
+	vs	
+Tig Bitties
+	
+Tues High C'
+		Tue Dec 15	10:30PM	Preview	Upper Canada Colle		RS
 Wed Dec 16
 14	
 Warriors vs John Cenas on 2026-12-16 at 19:00
@@ -736,14 +701,6 @@ Zynboni
 M/W Mid B'
 		Mon Dec 21	8:00PM	Preview	St. Mikes Arena		RS
 15	
-Les Bahds vs Peter North Stars on 2026-12-21 at 21:00
-Les Bahds
-	vs	
-Peter North Stars
-	
-Monday C'
-		Mon Dec 21	9:00PM	Preview	Mattamy Athletic C		RS
-15	
 The Sahara vs 4 Lines on 2026-12-21 at 21:00
 The Sahara
 	vs	
@@ -751,6 +708,14 @@ The Sahara
 	
 M/W Low B'
 		Mon Dec 21	9:00PM	Preview	St. Mikes Arena		RS
+15	
+Les Bahds vs Peter North Stars on 2026-12-21 at 21:00
+Les Bahds
+	vs	
+Peter North Stars
+	
+Monday C'
+		Mon Dec 21	9:00PM	Preview	Mattamy Athletic C		RS
 15	
 Trash Pandas vs Black Stokes on 2026-12-21 at 22:00
 Trash Pandas
@@ -918,12 +883,6 @@ Grand Falls Cataracts
 	
 T/F High C'
 		Sun Dec 27	10:00PM	Preview	Mattamy Athletic C		RS
-
-
-
-
-
-
 
 
 
