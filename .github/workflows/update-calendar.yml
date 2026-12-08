@@ -15,6 +15,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-toronto-wild
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -47,7 +53,22 @@ jobs:
         if: always()
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+54585@users.noreply.github.com"
           git add -A data docs
           git diff --cached --quiet || git commit -m "Update Toronto Wild DMHL calendar"
           git push
+
+      - name: Configure GitHub Pages
+        if: success()
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: success()
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./docs
+
+      - name: Deploy GitHub Pages
+        if: success()
+        id: deployment
+        uses: actions/deploy-pages@v4
