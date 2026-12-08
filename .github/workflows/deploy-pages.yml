@@ -1,9 +1,6 @@
 name: Deploy DMHL calendar to GitHub Pages
 
 on:
-  workflow_run:
-    workflows: ["Update DMHL Toronto Wild calendar"]
-    types: [completed]
   workflow_dispatch:
 
 permissions:
