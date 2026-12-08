@@ -18,6 +18,7 @@ permissions:
   pages: write
   id-token: write
 
+# Retry-safe Pages deployment workflow
 concurrency:
   group: pages-toronto-wild
   cancel-in-progress: false
