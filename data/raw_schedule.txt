@@ -3,31 +3,6 @@ Use your left and right arrow keys to move from game to game. Press enter to ope
 SUN
 DEC
 6
-CoreFX
-7
-Drill N Fill
-3
-FINAL
-Dusters
-1
-Petes
-1
-FINAL
-AC
-6
-Angels
-4
-FINAL
-B' Leaguers
-4
-Rush
-1
-FINAL
-Hat-Tricks
-1
-Pine Trees
-1
-FINAL
 Devils
 2
 Rink Floyds
@@ -59,21 +34,29 @@ FINAL
 TUE
 DEC
 8
-Kraken Beers
-Defenders
-10:30PM
 McLarens
+4
 Aces
-10:30PM
+2
+FINAL
+Kraken Beers
+2
+Defenders
+4
+FINAL
 WED
 DEC
 9
 Dukes
+3
 Legs
-7:00PM
+7
+3RD
 Wolfpack
+4
 Finishers
-8:00PM
+4
+3RD
 Busch Ice
 Verns
 9:00PM
@@ -131,6 +114,24 @@ Hurricanes
 Surprise
 Sharks
 7:00PM
+AC
+Dusters
+8:00PM
+Slappers
+Petes
+9:00PM
+Team China
+Merv
+10:00PM
+MON
+DEC
+14
+Stokes
+Tanks
+8:00PM
+No-Dekes
+Pandas
+9:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -194,23 +195,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Tue Dec 8
-13	
-Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
-Kraken Beers
-	vs	
-Registered Net Defenders
-	
-Tues High C'
-		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
-13	
-Fraser McLarens vs Cornwall Aces on 2026-12-08 at 22:30
-Fraser McLarens
-	vs	
-Cornwall Aces
-	
-Tues High C'
-		Tue Dec 8	10:30PM	Preview	North Toronto Aren		RS
 Wed Dec 9
 13	
 Dukes of Gellington vs Scrambled Legs on 2026-12-09 at 19:00
@@ -219,7 +203,7 @@ Dukes of Gellington
 Scrambled Legs
 	
 M/W Low B'
-		Wed Dec 9	7:00PM	Preview	St. Mikes Arena		RS
+		Wed Dec 9	7:00PM	In Progress	St. Mikes Arena		RS
 13	
 Wolfpack vs Quick Finishers on 2026-12-09 at 20:00
 Wolfpack
@@ -227,7 +211,7 @@ Wolfpack
 Quick Finishers
 	
 M/W Mid B'
-		Wed Dec 9	8:00PM	Preview	St. Mikes Arena		RS
+		Wed Dec 9	8:00PM	In Progress	St. Mikes Arena		RS
 13	
 Busch Ice vs The Verns on 2026-12-09 at 21:00
 Busch Ice
@@ -279,14 +263,6 @@ Toronto Rush
 T/F Low C'
 		Fri Dec 11	7:30PM	Preview	Upper Canada Colle		RS
 13	
-Flames vs Busch Leaguers on 2026-12-11 at 20:00
-Flames
-	vs	
-Busch Leaguers
-	
-T/F Low C'
-		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
-13	
 KUHU Astronomias vs Trashers on 2026-12-11 at 20:00
 KUHU Astronomias
 	vs	
@@ -294,6 +270,14 @@ Trashers
 	
 T/F Mid C'
 		Fri Dec 11	8:00PM	Preview	St. Mikes Arena		RS
+13	
+Flames vs Busch Leaguers on 2026-12-11 at 20:00
+Flames
+	vs	
+Busch Leaguers
+	
+T/F Low C'
+		Fri Dec 11	8:00PM	Preview	Upper Canada Colle		RS
 13	
 CoreFX vs Toronto Generals on 2026-12-11 at 20:30
 CoreFX
@@ -442,14 +426,6 @@ John Cenas
 Tues Low B'
 		Tue Dec 15	10:00PM	Preview	Varsity Arena		RS
 14	
-No Doughty's vs Old Stars on 2026-12-15 at 22:30
-No Doughty's
-	vs	
-Old Stars
-	
-Tues High C'
-		Tue Dec 15	10:30PM	Preview	North Toronto Aren		RS
-14	
 Sweatpants vs Tig Bitties on 2026-12-15 at 22:30
 Sweatpants
 	vs	
@@ -457,6 +433,14 @@ Tig Bitties
 	
 Tues High C'
 		Tue Dec 15	10:30PM	Preview	Upper Canada Colle		RS
+14	
+No Doughty's vs Old Stars on 2026-12-15 at 22:30
+No Doughty's
+	vs	
+Old Stars
+	
+Tues High C'
+		Tue Dec 15	10:30PM	Preview	North Toronto Aren		RS
 Wed Dec 16
 14	
 Warriors vs John Cenas on 2026-12-16 at 19:00
@@ -632,14 +616,6 @@ The Sahara
 M/W Low B'
 		Mon Dec 21	9:00PM	Preview	St. Mikes Arena		RS
 15	
-Scrambled Legs vs Hawdogs on 2026-12-21 at 22:00
-Scrambled Legs
-	vs	
-Hawdogs
-	
-M/W Low B'
-		Mon Dec 21	10:00PM	Preview	St. Mikes Arena		RS
-15	
 Trash Pandas vs Black Stokes on 2026-12-21 at 22:00
 Trash Pandas
 	vs	
@@ -647,6 +623,14 @@ Black Stokes
 	
 Monday C'
 		Mon Dec 21	10:00PM	Preview	Mattamy Athletic C		RS
+15	
+Scrambled Legs vs Hawdogs on 2026-12-21 at 22:00
+Scrambled Legs
+	vs	
+Hawdogs
+	
+M/W Low B'
+		Mon Dec 21	10:00PM	Preview	St. Mikes Arena		RS
 15	
 Flat-Earthers vs Dukes of Gellington on 2026-12-21 at 22:30
 Flat-Earthers
@@ -689,11 +673,12 @@ Registered Net Defenders
 Tues High C'
 		Tue Dec 22	9:00PM	Preview	Mattamy Athletic C		RS
 15	
-Tig Bitties vs Beef on 2026-12-22 at 22:00
-Tig Bitties
+Flying Pigs vs Beef on 2026-12-22 at 22:00
+Flying Pigs
 	vs	
 Beef
 	
+Tues Low B'
 Tues High C'
 		Tue Dec 22	10:00PM	Preview	Mattamy Athletic C		RS
 15	
@@ -705,12 +690,11 @@ Micro Ducks
 Tues Low B'
 		Tue Dec 22	10:30PM	Preview	Upper Canada Colle		RS
 15	
-Flying Pigs vs Old Stars on 2026-12-22 at 23:00
-Flying Pigs
+Tig Bitties vs Old Stars on 2026-12-22 at 23:00
+Tig Bitties
 	vs	
 Old Stars
 	
-Tues Low B'
 Tues High C'
 		Tue Dec 22	11:00PM	Preview	Mattamy Athletic C		RS
 cross over game
@@ -798,9 +782,6 @@ Grand Falls Cataracts
 	
 T/F High C'
 		Sun Dec 27	10:00PM	Preview	Mattamy Athletic C		RS
-
-
-
 
 
 
