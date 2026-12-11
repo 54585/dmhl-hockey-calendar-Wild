@@ -13,11 +13,20 @@
     "c19188ad5262c8dbdcbf": {
       "team": "Toronto Wild",
       "opponent": "Patty Kings",
-      "location": "Upper Canada Colle",
+      "location": "St. Mikes Arena",
       "date": "2026-12-18",
       "time": "21:30",
       "first_seen": "2026-11-30T19:52:12.492773-05:00",
-      "last_seen": "2026-12-09T21:12:41.710430-05:00"
+      "last_seen": "2026-12-11T00:09:42.945279-05:00"
+    },
+    "abd14be0240c1fb525e9": {
+      "team": "Toronto Wild",
+      "opponent": "The Pine Trees",
+      "location": "Upper Canada Colle",
+      "date": "2027-01-03",
+      "time": "10:30",
+      "first_seen": "2026-12-11T00:09:42.945279-05:00",
+      "last_seen": "2026-12-11T00:09:42.945279-05:00"
     }
   }
 }
