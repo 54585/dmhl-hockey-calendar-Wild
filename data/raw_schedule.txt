@@ -53,7 +53,7 @@ Team China
 1
 Merv
 1
-3RD
+FINAL
 MON
 DEC
 14
@@ -192,47 +192,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Sat Dec 12
-13	
-Flying Camels vs Hurricanes on 2026-12-12 at 18:00
-Flying Camels
-	vs	
-Hurricanes
-	
-W Mid C'
-	4 - 1	Sat Dec 12	6:00PM	Final	St. Mikes Arena		RS
-13	
-Surprise vs Sharks on 2026-12-12 at 19:00
-Surprise
-	vs	
-Sharks
-	
-W Mid C'
-	5 - 5	Sat Dec 12	7:00PM	Final	St. Mikes Arena		RS
-13	
-Athlete's Care vs Dusters on 2026-12-12 at 20:00
-Athlete's Care
-	vs	
-Dusters
-	
-A'
-	4 - 2	Sat Dec 12	8:00PM	Final	St. Mikes Arena		RS
-13	
-Slappers vs Petes on 2026-12-12 at 21:00
-Slappers
-	vs	
-Petes
-	
-A'
-		Sat Dec 12	9:00PM	Preview	St. Mikes Arena		RS
-13	
-Team China vs Merv on 2026-12-12 at 22:00
-Team China
-	vs	
-Merv
-	
-W Mid C'
-		Sat Dec 12	10:00PM	In Progress	St. Mikes Arena		RS
 Mon Dec 14
 14	
 Black Stokes vs The Tanks on 2026-12-14 at 20:00
@@ -292,14 +251,6 @@ John Cenas
 Tues Low B'
 		Tue Dec 15	10:00PM	Preview	Varsity Arena		RS
 14	
-Sweatpants vs Tig Bitties on 2026-12-15 at 22:30
-Sweatpants
-	vs	
-Tig Bitties
-	
-Tues High C'
-		Tue Dec 15	10:30PM	Preview	Upper Canada Colle		RS
-14	
 No Doughty's vs Old Stars on 2026-12-15 at 22:30
 No Doughty's
 	vs	
@@ -307,6 +258,14 @@ Old Stars
 	
 Tues High C'
 		Tue Dec 15	10:30PM	Preview	North Toronto Aren		RS
+14	
+Sweatpants vs Tig Bitties on 2026-12-15 at 22:30
+Sweatpants
+	vs	
+Tig Bitties
+	
+Tues High C'
+		Tue Dec 15	10:30PM	Preview	Upper Canada Colle		RS
 Wed Dec 16
 14	
 Warriors vs John Cenas on 2026-12-16 at 19:00
@@ -991,12 +950,6 @@ Don Cherry's
 	
 M/W Mid B'
 		Wed Jan 6	10:00PM	Preview	St. Mikes Arena		RS
-
-
-
-
-
-
 
 
 
