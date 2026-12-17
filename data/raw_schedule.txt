@@ -1,31 +1,8 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-SAT
-DEC
-12
-Team China
-1
-Merv
-1
-FINAL
 MON
 DEC
 14
-Stokes
-4
-Tanks
-6
-FINAL
-No-Dekes
-1
-Pandas
-2
-FINAL
-Bahds
-2
-North Stars
-3
-FINAL
 Pigs
 2
 Ducks
@@ -53,7 +30,7 @@ No Doughty's
 2
 Old Stars
 7
-3RD
+FINAL
 Sweatpants
 2
 Bitties
@@ -63,17 +40,25 @@ WED
 DEC
 16
 Warriors
+2
 Cherry's
-7:00PM
+6
+FINAL
 Hagel House
+2
 Rockets
-8:00PM
+2
+FINAL
 Verns
+6
 Zynboni
-9:00PM
+5
+FINAL
 Wolfpack
+2
 Anglers
-10:00PM
+4
+3RD
 THU
 DEC
 17
@@ -92,11 +77,11 @@ Sickos
 EY KINGS
 Puxedos
 8:00PM
-Troopers
-Devils
-9:00PM
 Pine Trees
 Barnacles
+9:00PM
+Troopers
+Devils
 9:00PM
 Patty Kings
 Wild
@@ -134,6 +119,18 @@ Zynboni
 Bahds
 North Stars
 9:00PM
+Sahara
+4 Lines
+9:00PM
+Pandas
+Stokes
+10:00PM
+Legs
+Hawdogs
+10:00PM
+Earthers
+Dukes
+10:30PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -197,39 +194,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Wed Dec 16
-14	
-Warriors vs Don Cherry's on 2026-12-16 at 19:00
-Warriors
-	vs	
-Don Cherry's
-	
-M/W Mid B'
-		Wed Dec 16	7:00PM	Preview	St. Mikes Arena		RS
-14	
-Hagel House vs Snus Rockets on 2026-12-16 at 20:00
-Hagel House
-	vs	
-Snus Rockets
-	
-M/W Mid B'
-		Wed Dec 16	8:00PM	Preview	St. Mikes Arena		RS
-14	
-The Verns vs Zynboni on 2026-12-16 at 21:00
-The Verns
-	vs	
-Zynboni
-	
-M/W Mid B'
-		Wed Dec 16	9:00PM	Preview	St. Mikes Arena		RS
-14	
-Wolfpack vs The Buckled Anglers on 2026-12-16 at 22:00
-Wolfpack
-	vs	
-The Buckled Anglers
-	
-M/W Mid B'
-		Wed Dec 16	10:00PM	Preview	St. Mikes Arena		RS
 Thu Dec 17
 14	
 Moose vs KUHU Astronomias on 2026-12-17 at 22:30
@@ -249,14 +213,6 @@ Rink Floyds
 T/F Mid C'
 		Fri Dec 18	7:00PM	Preview	St. Mikes Arena		RS
 14	
-EY KINGS vs Puxedos on 2026-12-18 at 20:00
-EY KINGS
-	vs	
-Puxedos
-	
-T/F Mid C'
-		Fri Dec 18	8:00PM	Preview	St. Mikes Arena		RS
-14	
 Toronto St Hat-Tricks vs Suddenly Sickos on 2026-12-18 at 20:00
 Toronto St Hat-Tricks
 	vs	
@@ -265,13 +221,13 @@ Suddenly Sickos
 T/F Low B'
 		Fri Dec 18	8:00PM	Preview	Upper Canada Colle		RS
 14	
-Galaxy Troopers vs Blue Devils on 2026-12-18 at 21:00
-Galaxy Troopers
+EY KINGS vs Puxedos on 2026-12-18 at 20:00
+EY KINGS
 	vs	
-Blue Devils
+Puxedos
 	
 T/F Mid C'
-		Fri Dec 18	9:00PM	Preview	St. Mikes Arena		RS
+		Fri Dec 18	8:00PM	Preview	St. Mikes Arena		RS
 14	
 The Pine Trees vs Barnacles on 2026-12-18 at 21:00
 The Pine Trees
@@ -280,6 +236,14 @@ Barnacles
 	
 T/F Low B'
 		Fri Dec 18	9:00PM	Preview	Upper Canada Colle		RS
+14	
+Galaxy Troopers vs Blue Devils on 2026-12-18 at 21:00
+Galaxy Troopers
+	vs	
+Blue Devils
+	
+T/F Mid C'
+		Fri Dec 18	9:00PM	Preview	St. Mikes Arena		RS
 14	
 Patty Kings vs Toronto Wild on 2026-12-18 at 21:30
 Patty Kings
@@ -412,14 +376,6 @@ Cornwall Aces
 Tues High C'
 		Tue Dec 22	7:00PM	Preview	Mattamy Athletic C		RS
 15	
-Fraser McLarens vs No Doughty's on 2026-12-22 at 20:00
-Fraser McLarens
-	vs	
-No Doughty's
-	
-Tues High C'
-		Tue Dec 22	8:00PM	Preview	Mattamy Athletic C		RS
-15	
 John Cenas vs Solar Bears on 2026-12-22 at 20:00
 John Cenas
 	vs	
@@ -428,13 +384,13 @@ Solar Bears
 Tues Low B'
 		Tue Dec 22	8:00PM	Preview	Varsity Arena		RS
 15	
-Tail Chase Inc. vs Flying Pigs on 2026-12-22 at 21:00
-Tail Chase Inc.
+Fraser McLarens vs No Doughty's on 2026-12-22 at 20:00
+Fraser McLarens
 	vs	
-Flying Pigs
+No Doughty's
 	
-M/W Mid B'
-		Tue Dec 22	9:00PM	Preview	Varsity Arena		RS
+Tues High C'
+		Tue Dec 22	8:00PM	Preview	Mattamy Athletic C		RS
 15	
 Sweatpants vs Registered Net Defenders on 2026-12-22 at 21:00
 Sweatpants
@@ -444,13 +400,13 @@ Registered Net Defenders
 Tues High C'
 		Tue Dec 22	9:00PM	Preview	Mattamy Athletic C		RS
 15	
-Old Stars vs Beef on 2026-12-22 at 22:00
-Old Stars
+Tail Chase Inc. vs Flying Pigs on 2026-12-22 at 21:00
+Tail Chase Inc.
 	vs	
-Beef
+Flying Pigs
 	
-Tues High C'
-		Tue Dec 22	10:00PM	Preview	Mattamy Athletic C		RS
+M/W Mid B'
+		Tue Dec 22	9:00PM	Preview	Varsity Arena		RS
 15	
 Chiefs vs Warriors on 2026-12-22 at 22:00
 Chiefs
@@ -459,6 +415,14 @@ Warriors
 	
 M/W Mid B'
 		Tue Dec 22	10:00PM	Preview	Varsity Arena		RS
+15	
+Old Stars vs Beef on 2026-12-22 at 22:00
+Old Stars
+	vs	
+Beef
+	
+Tues High C'
+		Tue Dec 22	10:00PM	Preview	Mattamy Athletic C		RS
 15	
 FYC vs Micro Ducks on 2026-12-22 at 22:30
 FYC
@@ -903,11 +867,6 @@ Don Cherry's
 	
 M/W Mid B'
 		Wed Jan 6	10:00PM	Preview	St. Mikes Arena		RS
-
-
-
-
-
 
 
 
