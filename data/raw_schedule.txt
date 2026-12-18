@@ -1,13 +1,5 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-MON
-DEC
-14
-Pigs
-2
-Ducks
-4
-FINAL
 TUE
 DEC
 15
@@ -26,15 +18,15 @@ Bears
 Cenas
 3
 FINAL
-No Doughty's
-2
-Old Stars
-7
-FINAL
 Sweatpants
 2
 Bitties
 4
+FINAL
+No Doughty's
+2
+Old Stars
+7
 FINAL
 WED
 DEC
@@ -58,30 +50,32 @@ Wolfpack
 2
 Anglers
 4
-3RD
+FINAL
 THU
 DEC
 17
 Moose
+1
 KUHU
-10:30PM
+3
+FINAL
 FRI
 DEC
 18
 D' D's
 Rink Floyds
 7:00PM
-Hat-Tricks
-Sickos
-8:00PM
 EY KINGS
 Puxedos
 8:00PM
-Pine Trees
-Barnacles
-9:00PM
+Hat-Tricks
+Sickos
+8:00PM
 Troopers
 Devils
+9:00PM
+Pine Trees
+Barnacles
 9:00PM
 Patty Kings
 Wild
@@ -116,11 +110,11 @@ DEC
 Chiefs
 Zynboni
 8:00PM
-Bahds
-North Stars
-9:00PM
 Sahara
 4 Lines
+9:00PM
+Bahds
+North Stars
 9:00PM
 Pandas
 Stokes
@@ -131,6 +125,9 @@ Hawdogs
 Earthers
 Dukes
 10:30PM
+Tanks
+No-Dekes
+11:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -194,15 +191,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Thu Dec 17
-14	
-Moose vs KUHU Astronomias on 2026-12-17 at 22:30
-Moose
-	vs	
-KUHU Astronomias
-	
-T/F Mid C'
-		Thu Dec 17	10:30PM	Preview	North Toronto Aren		RS
 Fri Dec 18
 14	
 Double Doubles vs Rink Floyds on 2026-12-18 at 19:00
@@ -229,14 +217,6 @@ Puxedos
 T/F Mid C'
 		Fri Dec 18	8:00PM	Preview	St. Mikes Arena		RS
 14	
-The Pine Trees vs Barnacles on 2026-12-18 at 21:00
-The Pine Trees
-	vs	
-Barnacles
-	
-T/F Low B'
-		Fri Dec 18	9:00PM	Preview	Upper Canada Colle		RS
-14	
 Galaxy Troopers vs Blue Devils on 2026-12-18 at 21:00
 Galaxy Troopers
 	vs	
@@ -244,6 +224,14 @@ Blue Devils
 	
 T/F Mid C'
 		Fri Dec 18	9:00PM	Preview	St. Mikes Arena		RS
+14	
+The Pine Trees vs Barnacles on 2026-12-18 at 21:00
+The Pine Trees
+	vs	
+Barnacles
+	
+T/F Low B'
+		Fri Dec 18	9:00PM	Preview	Upper Canada Colle		RS
 14	
 Patty Kings vs Toronto Wild on 2026-12-18 at 21:30
 Patty Kings
@@ -335,14 +323,6 @@ The Sahara
 M/W Low B'
 		Mon Dec 21	9:00PM	Preview	St. Mikes Arena		RS
 15	
-Scrambled Legs vs Hawdogs on 2026-12-21 at 22:00
-Scrambled Legs
-	vs	
-Hawdogs
-	
-M/W Low B'
-		Mon Dec 21	10:00PM	Preview	St. Mikes Arena		RS
-15	
 Trash Pandas vs Black Stokes on 2026-12-21 at 22:00
 Trash Pandas
 	vs	
@@ -350,6 +330,14 @@ Black Stokes
 	
 Monday C'
 		Mon Dec 21	10:00PM	Preview	Mattamy Athletic C		RS
+15	
+Scrambled Legs vs Hawdogs on 2026-12-21 at 22:00
+Scrambled Legs
+	vs	
+Hawdogs
+	
+M/W Low B'
+		Mon Dec 21	10:00PM	Preview	St. Mikes Arena		RS
 15	
 Flat-Earthers vs Dukes of Gellington on 2026-12-21 at 22:30
 Flat-Earthers
@@ -450,10 +438,10 @@ PDIYM
 M/W Low B'
 		Wed Dec 23	7:00PM	Preview	St. Mikes Arena		RS
 15	
-The Buckled Anglers vs Warriors on 2026-12-23 at 20:00
+The Buckled Anglers vs The Verns on 2026-12-23 at 20:00
 The Buckled Anglers
 	vs	
-Warriors
+The Verns
 	
 M/W Mid B'
 		Wed Dec 23	8:00PM	Preview	St. Mikes Arena		RS
@@ -867,8 +855,6 @@ Don Cherry's
 	
 M/W Mid B'
 		Wed Jan 6	10:00PM	Preview	St. Mikes Arena		RS
-
-
 
 
 
