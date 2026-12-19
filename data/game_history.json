@@ -26,7 +26,25 @@
       "date": "2027-01-03",
       "time": "10:30",
       "first_seen": "2026-12-11T00:09:42.945279-05:00",
-      "last_seen": "2026-12-18T12:16:33.948897-05:00"
+      "last_seen": "2026-12-19T11:26:16.233413-05:00"
+    },
+    "c9976d3dac6acf14436e": {
+      "team": "Toronto Wild",
+      "opponent": "Micro Ducks",
+      "location": "Varsity Arena",
+      "date": "2026-12-22",
+      "time": "22:30",
+      "first_seen": "2026-12-19T11:26:16.233413-05:00",
+      "last_seen": "2026-12-19T11:26:16.233413-05:00"
+    },
+    "9f96afbdd9325205599d": {
+      "team": "Toronto Wild",
+      "opponent": "Patty Kings",
+      "location": "Mattamy Athletic C",
+      "date": "2027-01-07",
+      "time": "22:00",
+      "first_seen": "2026-12-19T11:26:16.233413-05:00",
+      "last_seen": "2026-12-19T11:26:16.233413-05:00"
     }
   }
 }

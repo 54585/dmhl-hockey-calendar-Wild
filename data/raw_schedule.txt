@@ -1,51 +1,8 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-TUE
-DEC
-15
-Rock
-5
-Beef
-2
-FINAL
-FYC
-9
-Tail Chase
-1
-FINAL
-Bears
-6
-Cenas
-3
-FINAL
-Sweatpants
-2
-Bitties
-4
-FINAL
-No Doughty's
-2
-Old Stars
-7
-FINAL
 WED
 DEC
 16
-Warriors
-2
-Cherry's
-6
-FINAL
-Hagel House
-2
-Rockets
-2
-FINAL
-Verns
-6
-Zynboni
-5
-FINAL
 Wolfpack
 2
 Anglers
@@ -63,29 +20,45 @@ FRI
 DEC
 18
 D' D's
+2
 Rink Floyds
-7:00PM
+4
+FINAL
 EY KINGS
+3
 Puxedos
-8:00PM
+6
+FINAL
 Hat-Tricks
+0
 Sickos
-8:00PM
-Troopers
-Devils
-9:00PM
+3
+FINAL
 Pine Trees
+1
 Barnacles
-9:00PM
+1
+FINAL
+Troopers
+3
+Devils
+7
+FINAL
 Patty Kings
-Wild
-9:30PM
+4
+Quail
+1
+FINAL
 Whalers
+2
 Dolphins
-10:00PM
+5
+FINAL
 Panthers
+2
 Sauce
-10:30PM
+6
+FINAL
 SAT
 DEC
 19
@@ -128,6 +101,33 @@ Dukes
 Tanks
 No-Dekes
 11:00PM
+TUE
+DEC
+22
+Kraken Beers
+Aces
+7:00PM
+McLarens
+No Doughty's
+8:00PM
+Cenas
+Bears
+8:00PM
+Sweatpants
+Defenders
+9:00PM
+Tail Chase
+Pigs
+9:00PM
+Chiefs
+Warriors
+10:00PM
+Old Stars
+Beef
+10:00PM
+Wild
+Ducks
+10:30PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -191,71 +191,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Fri Dec 18
-14	
-Double Doubles vs Rink Floyds on 2026-12-18 at 19:00
-Double Doubles
-	vs	
-Rink Floyds
-	
-T/F Mid C'
-		Fri Dec 18	7:00PM	Preview	St. Mikes Arena		RS
-14	
-Toronto St Hat-Tricks vs Suddenly Sickos on 2026-12-18 at 20:00
-Toronto St Hat-Tricks
-	vs	
-Suddenly Sickos
-	
-T/F Low B'
-		Fri Dec 18	8:00PM	Preview	Upper Canada Colle		RS
-14	
-EY KINGS vs Puxedos on 2026-12-18 at 20:00
-EY KINGS
-	vs	
-Puxedos
-	
-T/F Mid C'
-		Fri Dec 18	8:00PM	Preview	St. Mikes Arena		RS
-14	
-Galaxy Troopers vs Blue Devils on 2026-12-18 at 21:00
-Galaxy Troopers
-	vs	
-Blue Devils
-	
-T/F Mid C'
-		Fri Dec 18	9:00PM	Preview	St. Mikes Arena		RS
-14	
-The Pine Trees vs Barnacles on 2026-12-18 at 21:00
-The Pine Trees
-	vs	
-Barnacles
-	
-T/F Low B'
-		Fri Dec 18	9:00PM	Preview	Upper Canada Colle		RS
-14	
-Patty Kings vs Toronto Wild on 2026-12-18 at 21:30
-Patty Kings
-	vs	
-Toronto Wild
-	
-T/F Low B'
-		Fri Dec 18	9:30PM	Preview	Upper Canada Colle		RS
-14	
-Whalers vs Arctic Dolphins on 2026-12-18 at 22:00
-Whalers
-	vs	
-Arctic Dolphins
-	
-T/F Low B'
-		Fri Dec 18	10:00PM	Preview	Upper Canada Colle		RS
-14	
-Panthers vs Flying Sauce Passes on 2026-12-18 at 22:30
-Panthers
-	vs	
-Flying Sauce Passes
-	
-T/F Low B'
-		Fri Dec 18	10:30PM	Preview	Upper Canada Colle		RS
 Sat Dec 19
 14	
 Surprise vs Merv on 2026-12-19 at 18:00
@@ -307,14 +242,6 @@ Zynboni
 M/W Mid B'
 		Mon Dec 21	8:00PM	Preview	St. Mikes Arena		RS
 15	
-Les Bahds vs Peter North Stars on 2026-12-21 at 21:00
-Les Bahds
-	vs	
-Peter North Stars
-	
-Monday C'
-		Mon Dec 21	9:00PM	Preview	Mattamy Athletic C		RS
-15	
 The Sahara vs 4 Lines on 2026-12-21 at 21:00
 The Sahara
 	vs	
@@ -322,6 +249,14 @@ The Sahara
 	
 M/W Low B'
 		Mon Dec 21	9:00PM	Preview	St. Mikes Arena		RS
+15	
+Les Bahds vs Peter North Stars on 2026-12-21 at 21:00
+Les Bahds
+	vs	
+Peter North Stars
+	
+Monday C'
+		Mon Dec 21	9:00PM	Preview	Mattamy Athletic C		RS
 15	
 Trash Pandas vs Black Stokes on 2026-12-21 at 22:00
 Trash Pandas
@@ -364,14 +299,6 @@ Cornwall Aces
 Tues High C'
 		Tue Dec 22	7:00PM	Preview	Mattamy Athletic C		RS
 15	
-John Cenas vs Solar Bears on 2026-12-22 at 20:00
-John Cenas
-	vs	
-Solar Bears
-	
-Tues Low B'
-		Tue Dec 22	8:00PM	Preview	Varsity Arena		RS
-15	
 Fraser McLarens vs No Doughty's on 2026-12-22 at 20:00
 Fraser McLarens
 	vs	
@@ -380,13 +307,13 @@ No Doughty's
 Tues High C'
 		Tue Dec 22	8:00PM	Preview	Mattamy Athletic C		RS
 15	
-Sweatpants vs Registered Net Defenders on 2026-12-22 at 21:00
-Sweatpants
+John Cenas vs Solar Bears on 2026-12-22 at 20:00
+John Cenas
 	vs	
-Registered Net Defenders
+Solar Bears
 	
-Tues High C'
-		Tue Dec 22	9:00PM	Preview	Mattamy Athletic C		RS
+Tues Low B'
+		Tue Dec 22	8:00PM	Preview	Varsity Arena		RS
 15	
 Tail Chase Inc. vs Flying Pigs on 2026-12-22 at 21:00
 Tail Chase Inc.
@@ -396,13 +323,13 @@ Flying Pigs
 M/W Mid B'
 		Tue Dec 22	9:00PM	Preview	Varsity Arena		RS
 15	
-Chiefs vs Warriors on 2026-12-22 at 22:00
-Chiefs
+Sweatpants vs Registered Net Defenders on 2026-12-22 at 21:00
+Sweatpants
 	vs	
-Warriors
+Registered Net Defenders
 	
-M/W Mid B'
-		Tue Dec 22	10:00PM	Preview	Varsity Arena		RS
+Tues High C'
+		Tue Dec 22	9:00PM	Preview	Mattamy Athletic C		RS
 15	
 Old Stars vs Beef on 2026-12-22 at 22:00
 Old Stars
@@ -412,11 +339,20 @@ Beef
 Tues High C'
 		Tue Dec 22	10:00PM	Preview	Mattamy Athletic C		RS
 15	
-FYC vs Micro Ducks on 2026-12-22 at 22:30
-FYC
+Chiefs vs Warriors on 2026-12-22 at 22:00
+Chiefs
+	vs	
+Warriors
+	
+M/W Mid B'
+		Tue Dec 22	10:00PM	Preview	Varsity Arena		RS
+15	
+Toronto Wild vs Micro Ducks on 2026-12-22 at 22:30
+Toronto Wild
 	vs	
 Micro Ducks
 	
+T/F Low B'
 Tues Low B'
 		Tue Dec 22	10:30PM	Preview	Upper Canada Colle		RS
 15	
@@ -495,13 +431,13 @@ Boss Hoggs
 T/F High C'
 		Sun Dec 27	1:30PM	Preview	Upper Canada Colle		RS
 15	
-Trashers vs Blackholes on 2026-12-27 at 21:00
+Trashers vs Team China on 2026-12-27 at 21:00
 Trashers
 	vs	
-Blackholes
+Team China
 	
 T/F Mid C'
-T/F Low C'
+W Mid C'
 		Sun Dec 27	9:00PM	Preview	Mattamy Athletic C		RS
 Cross Over Game
 15	
@@ -530,14 +466,6 @@ Zynboni
 M/W Mid B'
 		Mon Dec 28	8:30PM	Preview	Upper Canada Colle		RS
 16	
-Dukes of Gellington vs 4 Lines on 2026-12-28 at 21:00
-Dukes of Gellington
-	vs	
-4 Lines
-	
-M/W Low B'
-		Mon Dec 28	9:00PM	Preview	St. Mikes Arena		RS
-16	
 Les Bahds vs Trash Pandas on 2026-12-28 at 21:00
 Les Bahds
 	vs	
@@ -545,6 +473,14 @@ Trash Pandas
 	
 Monday C'
 		Mon Dec 28	9:00PM	Preview	Mattamy Athletic C		RS
+16	
+Dukes of Gellington vs 4 Lines on 2026-12-28 at 21:00
+Dukes of Gellington
+	vs	
+4 Lines
+	
+M/W Low B'
+		Mon Dec 28	9:00PM	Preview	St. Mikes Arena		RS
 16	
 Don Cherry's vs Busch Ice on 2026-12-28 at 22:00
 Don Cherry's
@@ -718,14 +654,6 @@ Dukes of Gellington
 M/W Low B'
 		Mon Jan 4	8:00PM	Preview	St. Mikes Arena		RS
 17	
-Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
-Toronto No-Dekes
-	vs	
-The Tanks
-	
-Monday C'
-		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
-17	
 Scrambled Legs vs 4 Lines on 2027-01-04 at 21:00
 Scrambled Legs
 	vs	
@@ -733,6 +661,14 @@ Scrambled Legs
 	
 M/W Low B'
 		Mon Jan 4	9:00PM	Preview	St. Mikes Arena		RS
+17	
+Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
+Toronto No-Dekes
+	vs	
+The Tanks
+	
+Monday C'
+		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
 17	
 Flat-Earthers vs The Sahara on 2027-01-04 at 22:00
 Flat-Earthers
@@ -855,6 +791,257 @@ Don Cherry's
 	
 M/W Mid B'
 		Wed Jan 6	10:00PM	Preview	St. Mikes Arena		RS
+Thu Jan 7
+17	
+The Pine Trees vs Flying Sauce Passes on 2027-01-07 at 20:00
+The Pine Trees
+	vs	
+Flying Sauce Passes
+	
+T/F Low B'
+		Thu Jan 7	8:00PM	Preview	Mattamy Athletic C		RS
+17	
+CoreFX vs Snow Leopards on 2027-01-07 at 21:00
+CoreFX
+	vs	
+Snow Leopards
+	
+A'
+		Thu Jan 7	9:00PM	Preview	Mattamy Athletic C		RS
+17	
+Patty Kings vs Toronto Wild on 2027-01-07 at 22:00
+Patty Kings
+	vs	
+Toronto Wild
+	
+T/F Low B'
+		Thu Jan 7	10:00PM	Preview	Mattamy Athletic C		RS
+17	
+Puxedos vs Jazz on 2027-01-07 at 23:00
+Puxedos
+	vs	
+Jazz
+	
+T/F Mid C'
+		Thu Jan 7	11:00PM	Preview	Mattamy Athletic C		RS
+Fri Jan 8
+17	
+Blue Devils vs KUHU Astronomias on 2027-01-08 at 19:00
+Blue Devils
+	vs	
+KUHU Astronomias
+	
+T/F Mid C'
+		Fri Jan 8	7:00PM	Preview	St. Mikes Arena		RS
+17	
+Trashers vs Seagulls on 2027-01-08 at 19:30
+Trashers
+	vs	
+Seagulls
+	
+T/F Mid C'
+		Fri Jan 8	7:30PM	Preview	Upper Canada Colle		RS
+17	
+Galaxy Troopers vs EY KINGS on 2027-01-08 at 20:00
+Galaxy Troopers
+	vs	
+EY KINGS
+	
+T/F Mid C'
+		Fri Jan 8	8:00PM	Preview	Upper Canada Colle		RS
+17	
+Golden Knights vs Busch Leaguers on 2027-01-08 at 20:00
+Golden Knights
+	vs	
+Busch Leaguers
+	
+T/F Low C'
+		Fri Jan 8	8:00PM	Preview	St. Mikes Arena		RS
+17	
+Whalers vs Barnacles on 2027-01-08 at 20:30
+Whalers
+	vs	
+Barnacles
+	
+T/F Low B'
+		Fri Jan 8	8:30PM	Preview	Upper Canada Colle		RS
+17	
+Flames vs Blues on 2027-01-08 at 21:00
+Flames
+	vs	
+Blues
+	
+T/F Low C'
+		Fri Jan 8	9:00PM	Preview	St. Mikes Arena		RS
+17	
+Schooners vs Fighting Quail on 2027-01-08 at 21:00
+Schooners
+	vs	
+Fighting Quail
+	
+T/F High C'
+		Fri Jan 8	9:00PM	Preview	Mattamy Athletic C		RS
+17	
+Flying Fish vs Mutineers on 2027-01-08 at 21:00
+Flying Fish
+	vs	
+Mutineers
+	
+T/F Low C'
+		Fri Jan 8	9:00PM	Preview	Upper Canada Colle		RS
+17	
+Zamboneurs vs CS3PO's on 2027-01-08 at 21:30
+Zamboneurs
+	vs	
+CS3PO's
+	
+T/F Mid C'
+		Fri Jan 8	9:30PM	Preview	Upper Canada Colle		RS
+17	
+District 5 vs Blackholes on 2027-01-08 at 22:00
+District 5
+	vs	
+Blackholes
+	
+T/F Low C'
+		Fri Jan 8	10:00PM	Preview	Upper Canada Colle		RS
+17	
+Nordiques vs Black Ice on 2027-01-08 at 22:00
+Nordiques
+	vs	
+Black Ice
+	
+T/F High C'
+		Fri Jan 8	10:00PM	Preview	Mattamy Athletic C		RS
+17	
+Moose vs Double Doubles on 2027-01-08 at 22:30
+Moose
+	vs	
+Double Doubles
+	
+T/F Mid C'
+		Fri Jan 8	10:30PM	Preview	Upper Canada Colle		RS
+17	
+The Darts HC vs Toronto Rush on 2027-01-08 at 23:00
+The Darts HC
+	vs	
+Toronto Rush
+	
+T/F Low C'
+		Fri Jan 8	11:00PM	Preview	Mattamy Athletic C		RS
+Sat Jan 9
+17	
+Team China vs Sharks on 2027-01-09 at 18:00
+Team China
+	vs	
+Sharks
+	
+W Mid C'
+		Sat Jan 9	6:00PM	Preview	St. Mikes Arena		RS
+17	
+Grand Falls Cataracts vs Toronto Tropics on 2027-01-09 at 19:00
+Grand Falls Cataracts
+	vs	
+Toronto Tropics
+	
+T/F High C'
+		Sat Jan 9	7:00PM	Preview	St. Mikes Arena		RS
+17	
+The Gents vs Boss Hoggs on 2027-01-09 at 20:00
+The Gents
+	vs	
+Boss Hoggs
+	
+T/F High C'
+		Sat Jan 9	8:00PM	Preview	St. Mikes Arena		RS
+17	
+Merv vs Hurricanes on 2027-01-09 at 21:00
+Merv
+	vs	
+Hurricanes
+	
+W Mid C'
+		Sat Jan 9	9:00PM	Preview	St. Mikes Arena		RS
+17	
+Surprise vs Flying Camels on 2027-01-09 at 22:00
+Surprise
+	vs	
+Flying Camels
+	
+W Mid C'
+		Sat Jan 9	10:00PM	Preview	St. Mikes Arena		RS
+Sun Jan 10
+17	
+Petes vs Drill N Fill on 2027-01-10 at 10:30
+Petes
+	vs	
+Drill N Fill
+	
+A'
+		Sun Jan 10	10:30AM	Preview	Upper Canada Colle		RS
+17	
+Bri's Angels vs Athlete's Care on 2027-01-10 at 11:30
+Bri's Angels
+	vs	
+Athlete's Care
+	
+A'
+		Sun Jan 10	11:30AM	Preview	Upper Canada Colle		RS
+17	
+Shooters vs Slappers on 2027-01-10 at 12:30
+Shooters
+	vs	
+Slappers
+	
+A'
+		Sun Jan 10	12:30PM	Preview	Upper Canada Colle		RS
+17	
+Dusters vs Wizards of Oss on 2027-01-10 at 13:30
+Dusters
+	vs	
+Wizards of Oss
+	
+A'
+		Sun Jan 10	1:30PM	Preview	Upper Canada Colle		RS
+17	
+Timber Tappers vs Toronto Raccoons on 2027-01-10 at 21:00
+Timber Tappers
+	vs	
+Toronto Raccoons
+	
+T/F High C'
+		Sun Jan 10	9:00PM	Preview	Mattamy Athletic C		RS
+17	
+Rink Floyds vs Da Roc Pile on 2027-01-10 at 22:00
+Rink Floyds
+	vs	
+Da Roc Pile
+	
+T/F Mid C'
+		Sun Jan 10	10:00PM	Preview	Mattamy Athletic C		RS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

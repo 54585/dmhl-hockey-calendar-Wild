@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-18T12:16:33.948897-05:00",
+  "checked_at": "2026-12-19T11:26:16.233413-05:00",
   "team": "Toronto Wild",
   "games": [
     {
-      "game_id": "c19188ad5262c8dbdcbf",
+      "game_id": "c9976d3dac6acf14436e",
       "team": "Toronto Wild",
-      "date": "2026-12-18",
-      "time": "21:30",
-      "opponent": "Patty Kings",
-      "location": "Upper Canada Colle",
-      "source_text": "Fri Dec 18 9:00PM Preview Upper Canada Colle RS | 14 | Patty Kings vs Toronto Wild on 2026-12-18 at 21:30 | Patty Kings | vs | Toronto Wild | T/F Low B' | Fri Dec 18 9:30PM Preview Upper Canada Colle RS | 14 | Whalers vs Arctic Dolphins on 2026-12-18 at 22:00 | Whalers",
-      "first_seen": "2026-11-30T19:52:12.492773-05:00",
-      "last_seen": "2026-12-18T12:16:33.948897-05:00"
+      "date": "2026-12-22",
+      "time": "22:30",
+      "opponent": "Micro Ducks",
+      "location": "Varsity Arena",
+      "source_text": "Warriors | M/W Mid B' | Tue Dec 22 10:00PM Preview Varsity Arena RS | 15 | Toronto Wild vs Micro Ducks on 2026-12-22 at 22:30 | Toronto Wild | vs | Micro Ducks | T/F Low B' | Tues Low B' | Tue Dec 22 10:30PM Preview Upper Canada Colle RS",
+      "first_seen": "2026-12-19T11:26:16.233413-05:00",
+      "last_seen": "2026-12-19T11:26:16.233413-05:00"
     },
     {
       "game_id": "abd14be0240c1fb525e9",
@@ -22,7 +22,18 @@
       "location": "Upper Canada Colle",
       "source_text": "Sun Jan 3 | 16 | The Pine Trees vs Toronto Wild on 2027-01-03 at 10:30 | The Pine Trees | vs | Toronto Wild | T/F Low B' | Sun Jan 3 10:30AM Preview Upper Canada Colle RS | 16 | Flying Sauce Passes vs Patty Kings on 2027-01-03 at 11:30 | Flying Sauce Passes",
       "first_seen": "2026-12-11T00:09:42.945279-05:00",
-      "last_seen": "2026-12-18T12:16:33.948897-05:00"
+      "last_seen": "2026-12-19T11:26:16.233413-05:00"
+    },
+    {
+      "game_id": "9f96afbdd9325205599d",
+      "team": "Toronto Wild",
+      "date": "2027-01-07",
+      "time": "22:00",
+      "opponent": "Patty Kings",
+      "location": "Mattamy Athletic C",
+      "source_text": "Thu Jan 7 9:00PM Preview Mattamy Athletic C RS | 17 | Patty Kings vs Toronto Wild on 2027-01-07 at 22:00 | Patty Kings | vs | Toronto Wild | T/F Low B' | Thu Jan 7 10:00PM Preview Mattamy Athletic C RS | 17 | Puxedos vs Jazz on 2027-01-07 at 23:00 | Puxedos",
+      "first_seen": "2026-12-19T11:26:16.233413-05:00",
+      "last_seen": "2026-12-19T11:26:16.233413-05:00"
     }
   ]
 }
