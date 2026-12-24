@@ -1,31 +1,8 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-MON
-DEC
-21
-Tanks
-3
-No-Dekes
-3
-FINAL
 TUE
 DEC
 22
-Kraken Beers
-6
-Aces
-3
-FINAL
-Cenas
-2
-Bears
-5
-FINAL
-McLarens
-2
-No Doughty's
-5
-FINAL
 Sweatpants
 5
 Defenders
@@ -60,17 +37,25 @@ WED
 DEC
 23
 Muffin Men
+5
 Pucks Deep
-7:00PM
+7
+3RD
 Anglers
+0
 Rockets
-8:00PM
+7
+3RD
 Cherry's
+0
 Verns
-9:00PM
+0
+FINAL
 Busch Ice
+0
 Hagel House
-10:00PM
+1
+FORFEIT
 SUN
 DEC
 27
@@ -101,11 +86,11 @@ Bears
 Anglers
 Zynboni
 8:30PM
-Bahds
-Pandas
-9:00PM
 Dukes
 4 Lines
+9:00PM
+Bahds
+Pandas
 9:00PM
 Cherry's
 Busch Ice
@@ -128,6 +113,18 @@ Cenas
 Kraken Beers
 Old Stars
 8:00PM
+McLarens
+Bitties
+9:00PM
+Rock
+Defenders
+10:00PM
+Aces
+Beef
+10:30PM
+No Doughty's
+Sweatpants
+11:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -191,39 +188,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Wed Dec 23
-15	
-Muffin Men vs PDIYM on 2026-12-23 at 19:00
-Muffin Men
-	vs	
-PDIYM
-	
-M/W Low B'
-		Wed Dec 23	7:00PM	Preview	St. Mikes Arena		RS
-15	
-The Buckled Anglers vs Snus Rockets on 2026-12-23 at 20:00
-The Buckled Anglers
-	vs	
-Snus Rockets
-	
-M/W Mid B'
-		Wed Dec 23	8:00PM	Preview	St. Mikes Arena		RS
-15	
-Don Cherry's vs The Verns on 2026-12-23 at 21:00
-Don Cherry's
-	vs	
-The Verns
-	
-M/W Mid B'
-		Wed Dec 23	9:00PM	Preview	St. Mikes Arena		RS
-15	
-Busch Ice vs Hagel House on 2026-12-23 at 22:00
-Busch Ice
-	vs	
-Hagel House
-	
-M/W Mid B'
-		Wed Dec 23	10:00PM	Preview	St. Mikes Arena		RS
 Sun Dec 27
 15	
 Toronto Raccoons vs Schooners on 2026-12-27 at 10:30
@@ -293,14 +257,6 @@ Zynboni
 M/W Mid B'
 		Mon Dec 28	8:30PM	Preview	Upper Canada Colle		RS
 16	
-Dukes of Gellington vs 4 Lines on 2026-12-28 at 21:00
-Dukes of Gellington
-	vs	
-4 Lines
-	
-M/W Low B'
-		Mon Dec 28	9:00PM	Preview	St. Mikes Arena		RS
-16	
 Les Bahds vs Trash Pandas on 2026-12-28 at 21:00
 Les Bahds
 	vs	
@@ -309,13 +265,13 @@ Trash Pandas
 Monday C'
 		Mon Dec 28	9:00PM	Preview	Mattamy Athletic C		RS
 16	
-Don Cherry's vs Busch Ice on 2026-12-28 at 22:00
-Don Cherry's
+Dukes of Gellington vs 4 Lines on 2026-12-28 at 21:00
+Dukes of Gellington
 	vs	
-Busch Ice
+4 Lines
 	
-M/W Mid B'
-		Mon Dec 28	10:00PM	Preview	Upper Canada Colle		RS
+M/W Low B'
+		Mon Dec 28	9:00PM	Preview	St. Mikes Arena		RS
 16	
 Toronto No-Dekes vs Black Stokes on 2026-12-28 at 22:00
 Toronto No-Dekes
@@ -324,6 +280,14 @@ Black Stokes
 	
 Monday C'
 		Mon Dec 28	10:00PM	Preview	Mattamy Athletic C		RS
+16	
+Don Cherry's vs Busch Ice on 2026-12-28 at 22:00
+Don Cherry's
+	vs	
+Busch Ice
+	
+M/W Mid B'
+		Mon Dec 28	10:00PM	Preview	Upper Canada Colle		RS
 16	
 Muffin Men vs Scrambled Legs on 2026-12-28 at 22:30
 Muffin Men
@@ -481,14 +445,6 @@ Dukes of Gellington
 M/W Low B'
 		Mon Jan 4	8:00PM	Preview	St. Mikes Arena		RS
 17	
-Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
-Toronto No-Dekes
-	vs	
-The Tanks
-	
-Monday C'
-		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
-17	
 Scrambled Legs vs 4 Lines on 2027-01-04 at 21:00
 Scrambled Legs
 	vs	
@@ -496,6 +452,14 @@ Scrambled Legs
 	
 M/W Low B'
 		Mon Jan 4	9:00PM	Preview	St. Mikes Arena		RS
+17	
+Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
+Toronto No-Dekes
+	vs	
+The Tanks
+	
+Monday C'
+		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
 17	
 Flat-Earthers vs The Sahara on 2027-01-04 at 22:00
 Flat-Earthers
@@ -846,11 +810,6 @@ Da Roc Pile
 	
 T/F Mid C'
 		Sun Jan 10	10:00PM	Preview	Mattamy Athletic C		RS
-
-
-
-
-
 
 
 
