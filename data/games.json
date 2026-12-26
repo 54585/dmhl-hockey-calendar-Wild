@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T13:14:15.438264-05:00",
+  "checked_at": "2026-12-26T12:14:35.914510-05:00",
   "team": "Toronto Wild",
   "games": [
     {
@@ -11,7 +11,7 @@
       "location": "Upper Canada Colle",
       "source_text": "Sun Jan 3 | 16 | The Pine Trees vs Toronto Wild on 2027-01-03 at 10:30 | The Pine Trees | vs | Toronto Wild | T/F Low B' | Sun Jan 3 10:30AM Preview Upper Canada Colle RS | 16 | Flying Sauce Passes vs Patty Kings on 2027-01-03 at 11:30 | Flying Sauce Passes",
       "first_seen": "2026-12-11T00:09:42.945279-05:00",
-      "last_seen": "2026-12-25T13:14:15.438264-05:00"
+      "last_seen": "2026-12-26T12:14:35.914510-05:00"
     },
     {
       "game_id": "9f96afbdd9325205599d",
@@ -22,7 +22,7 @@
       "location": "Mattamy Athletic C",
       "source_text": "Thu Jan 7 9:00PM Preview Mattamy Athletic C RS | 17 | Patty Kings vs Toronto Wild on 2027-01-07 at 22:00 | Patty Kings | vs | Toronto Wild | T/F Low B' | Thu Jan 7 10:00PM Preview Mattamy Athletic C RS | 17 | Puxedos vs Jazz on 2027-01-07 at 23:00 | Puxedos",
       "first_seen": "2026-12-19T11:26:16.233413-05:00",
-      "last_seen": "2026-12-25T13:14:15.438264-05:00"
+      "last_seen": "2026-12-26T12:14:35.914510-05:00"
     }
   ]
 }
