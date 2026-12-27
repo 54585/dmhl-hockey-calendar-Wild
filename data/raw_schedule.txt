@@ -3,21 +3,6 @@ Use your left and right arrow keys to move from game to game. Press enter to ope
 TUE
 DEC
 22
-Sweatpants
-5
-Defenders
-2
-FINAL
-Tail Chase
-6
-Pigs
-5
-FINAL
-Old Stars
-8
-Beef
-3
-FINAL
 Chiefs
 0
 Warriors
@@ -59,22 +44,24 @@ FORFEIT
 SUN
 DEC
 27
-Raccoons
+Cataracts
 Schooners
 10:30AM
 Black Ice
 Tappers
 11:30AM
 Nordiques
+0
 Quail
-12:30PM
+0
+1ST
 Tropics
 Hoggs
 1:30PM
 Trashers
 Team China
 9:00PM
-Gents
+Raccoons
 Cataracts
 10:00PM
 MON
@@ -125,6 +112,18 @@ Beef
 No Doughty's
 Sweatpants
 11:00PM
+WED
+DEC
+30
+Sahara
+Hawdogs
+6:00PM
+Wolfpack
+Rockets
+7:00PM
+Earthers
+Pucks Deep
+8:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
