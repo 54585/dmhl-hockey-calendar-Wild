@@ -1,47 +1,11 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-SUN
-DEC
-27
-Trashers
-3
-Team China
-3
-FINAL
-Cataracts
-0
-Gents
-1
-FORFEIT
 MON
 DEC
 28
-Pigs
-3
-Bears
-5
-FINAL
-Anglers
-Zynboni
-8:30PM
-Dukes
-7
-4 Lines
-3
-FINAL
-Bahds
-0
-Pandas
-6
-FINAL
 Cherry's
 Busch Ice
 10:00PM
-No-Dekes
-0
-Stokes
-3
-FINAL
 Muffin Men
 0
 Legs
@@ -56,29 +20,43 @@ TUE
 DEC
 29
 Warriors
+9
 Cenas
-7:00PM
+5
+FINAL
 Kraken Beers
+2
 Tappers
-8:00PM
+2
+FINAL
 McLarens
+1
 Bitties
-9:00PM
+8
+FINAL
 Rock
+4
 Defenders
-10:00PM
+0
+FINAL
 Aces
+3
 Beef
-10:30PM
+3
+FINAL
 No Doughty's
+0
 Sweatpants
-11:00PM
+1
+FORFEIT
 WED
 DEC
 30
 Sahara
+2
 Hawdogs
-6:00PM
+0
+1ST
 Wolfpack
 Rockets
 7:00PM
@@ -123,6 +101,30 @@ Legs
 9:00PM
 North Stars
 Pandas
+10:00PM
+Earthers
+Sahara
+10:00PM
+Pucks Deep
+Hawdogs
+10:30PM
+Bahds
+Stokes
+11:00PM
+TUE
+JAN
+5
+Beef
+McLarens
+7:00PM
+Aces
+Old Stars
+8:00PM
+Tail Chase
+Ducks
+9:00PM
+No Doughty's
+Kraken Beers
 10:00PM
 opens in new window
 HOME
@@ -187,57 +189,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Tue Dec 29
-16	
-Warriors vs John Cenas on 2026-12-29 at 19:00
-Warriors
-	vs	
-John Cenas
-	
-M/W Mid B'
-Tues Low B'
-		Tue Dec 29	7:00PM	Preview	Mattamy Athletic C		RS
-16	
-Kraken Beers vs Timber Tappers on 2026-12-29 at 20:00
-Kraken Beers
-	vs	
-Timber Tappers
-	
-Tues High C'
-T/F High C'
-		Tue Dec 29	8:00PM	Preview	Mattamy Athletic C		RS
-16	
-Fraser McLarens vs Tig Bitties on 2026-12-29 at 21:00
-Fraser McLarens
-	vs	
-Tig Bitties
-	
-Tues High C'
-		Tue Dec 29	9:00PM	Preview	Mattamy Athletic C		RS
-16	
-Sgt. Rock vs Registered Net Defenders on 2026-12-29 at 22:00
-Sgt. Rock
-	vs	
-Registered Net Defenders
-	
-Tues High C'
-		Tue Dec 29	10:00PM	Preview	Mattamy Athletic C		RS
-16	
-Cornwall Aces vs Beef on 2026-12-29 at 22:30
-Cornwall Aces
-	vs	
-Beef
-	
-Tues High C'
-		Tue Dec 29	10:30PM	Preview	Upper Canada Colle		RS
-16	
-No Doughty's vs Sweatpants on 2026-12-29 at 23:00
-No Doughty's
-	vs	
-Sweatpants
-	
-Tues High C'
-		Tue Dec 29	11:00PM	Preview	Mattamy Athletic C		RS
 Wed Dec 30
 16	
 The Sahara vs Hawdogs on 2026-12-30 at 18:00
@@ -246,7 +197,7 @@ The Sahara
 Hawdogs
 	
 M/W Low B'
-		Wed Dec 30	6:00PM	Preview	Mattamy Athletic C		RS
+		Wed Dec 30	6:00PM	In Progress	Mattamy Athletic C		RS
 16	
 Wolfpack vs Snus Rockets on 2026-12-30 at 19:00
 Wolfpack
@@ -330,14 +281,6 @@ Dukes of Gellington
 M/W Low B'
 		Mon Jan 4	8:00PM	Preview	St. Mikes Arena		RS
 17	
-Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
-Toronto No-Dekes
-	vs	
-The Tanks
-	
-Monday C'
-		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
-17	
 Scrambled Legs vs 4 Lines on 2027-01-04 at 21:00
 Scrambled Legs
 	vs	
@@ -345,6 +288,14 @@ Scrambled Legs
 	
 M/W Low B'
 		Mon Jan 4	9:00PM	Preview	St. Mikes Arena		RS
+17	
+Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
+Toronto No-Dekes
+	vs	
+The Tanks
+	
+Monday C'
+		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
 17	
 Flat-Earthers vs The Sahara on 2027-01-04 at 22:00
 Flat-Earthers
@@ -518,14 +469,6 @@ Seagulls
 T/F Mid C'
 		Fri Jan 8	7:30PM	Preview	Upper Canada Colle		RS
 17	
-Golden Knights vs Busch Leaguers on 2027-01-08 at 20:00
-Golden Knights
-	vs	
-Busch Leaguers
-	
-T/F Low C'
-		Fri Jan 8	8:00PM	Preview	St. Mikes Arena		RS
-17	
 Galaxy Troopers vs EY KINGS on 2027-01-08 at 20:00
 Galaxy Troopers
 	vs	
@@ -534,6 +477,14 @@ EY KINGS
 T/F Mid C'
 		Fri Jan 8	8:00PM	Preview	Upper Canada Colle		RS
 17	
+Golden Knights vs Busch Leaguers on 2027-01-08 at 20:00
+Golden Knights
+	vs	
+Busch Leaguers
+	
+T/F Low C'
+		Fri Jan 8	8:00PM	Preview	St. Mikes Arena		RS
+17	
 Whalers vs Barnacles on 2027-01-08 at 20:30
 Whalers
 	vs	
@@ -541,14 +492,6 @@ Barnacles
 	
 T/F Low B'
 		Fri Jan 8	8:30PM	Preview	Upper Canada Colle		RS
-17	
-Schooners vs Fighting Quail on 2027-01-08 at 21:00
-Schooners
-	vs	
-Fighting Quail
-	
-T/F High C'
-		Fri Jan 8	9:00PM	Preview	Mattamy Athletic C		RS
 17	
 Flames vs Blues on 2027-01-08 at 21:00
 Flames
@@ -566,6 +509,14 @@ Mutineers
 T/F Low C'
 		Fri Jan 8	9:00PM	Preview	Upper Canada Colle		RS
 17	
+Schooners vs Fighting Quail on 2027-01-08 at 21:00
+Schooners
+	vs	
+Fighting Quail
+	
+T/F High C'
+		Fri Jan 8	9:00PM	Preview	Mattamy Athletic C		RS
+17	
 Zamboneurs vs CS3PO's on 2027-01-08 at 21:30
 Zamboneurs
 	vs	
@@ -574,14 +525,6 @@ CS3PO's
 T/F Mid C'
 		Fri Jan 8	9:30PM	Preview	Upper Canada Colle		RS
 17	
-Nordiques vs Black Ice on 2027-01-08 at 22:00
-Nordiques
-	vs	
-Black Ice
-	
-T/F High C'
-		Fri Jan 8	10:00PM	Preview	Mattamy Athletic C		RS
-17	
 District 5 vs Blackholes on 2027-01-08 at 22:00
 District 5
 	vs	
@@ -589,6 +532,14 @@ Blackholes
 	
 T/F Low C'
 		Fri Jan 8	10:00PM	Preview	Upper Canada Colle		RS
+17	
+Nordiques vs Black Ice on 2027-01-08 at 22:00
+Nordiques
+	vs	
+Black Ice
+	
+T/F High C'
+		Fri Jan 8	10:00PM	Preview	Mattamy Athletic C		RS
 17	
 Moose vs Double Doubles on 2027-01-08 at 22:30
 Moose
@@ -695,13 +646,6 @@ Da Roc Pile
 	
 T/F Mid C'
 		Sun Jan 10	10:00PM	Preview	Mattamy Athletic C		RS
-
-
-
-
-
-
-
 
 
 
