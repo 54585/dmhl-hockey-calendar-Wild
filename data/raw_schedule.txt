@@ -1,21 +1,5 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-MON
-DEC
-28
-Cherry's
-Busch Ice
-10:00PM
-Muffin Men
-0
-Legs
-1
-FORFEIT
-North Stars
-0
-Tanks
-2
-FINAL
 TUE
 DEC
 29
@@ -53,19 +37,25 @@ WED
 DEC
 30
 Sahara
-2
+6
 Hawdogs
-0
-1ST
+1
+FINAL
 Wolfpack
+5
 Rockets
-7:00PM
+5
+FINAL
 Earthers
+2
 Pucks Deep
-8:00PM
+6
+FINAL
 Hagel House
+0
 Verns
-9:00PM
+1
+FORFEIT
 SUN
 JAN
 3
@@ -99,11 +89,11 @@ Tanks
 Legs
 4 Lines
 9:00PM
-North Stars
-Pandas
-10:00PM
 Earthers
 Sahara
+10:00PM
+North Stars
+Pandas
 10:00PM
 Pucks Deep
 Hawdogs
@@ -126,6 +116,18 @@ Ducks
 No Doughty's
 Kraken Beers
 10:00PM
+Rock
+Sweatpants
+10:30PM
+Defenders
+Bitties
+11:00PM
+WED
+JAN
+6
+Anglers
+Rockets
+6:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -189,39 +191,6 @@ APPLY
 FULL SCHEDULEMORE arrow_drop_down
 FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
-Wed Dec 30
-16	
-The Sahara vs Hawdogs on 2026-12-30 at 18:00
-The Sahara
-	vs	
-Hawdogs
-	
-M/W Low B'
-		Wed Dec 30	6:00PM	In Progress	Mattamy Athletic C		RS
-16	
-Wolfpack vs Snus Rockets on 2026-12-30 at 19:00
-Wolfpack
-	vs	
-Snus Rockets
-	
-M/W Mid B'
-		Wed Dec 30	7:00PM	Preview	St. Mikes Arena		RS
-16	
-Flat-Earthers vs PDIYM on 2026-12-30 at 20:00
-Flat-Earthers
-	vs	
-PDIYM
-	
-M/W Low B'
-		Wed Dec 30	8:00PM	Preview	St. Mikes Arena		RS
-16	
-Hagel House vs The Verns on 2026-12-30 at 21:00
-Hagel House
-	vs	
-The Verns
-	
-M/W Mid B'
-		Wed Dec 30	9:00PM	Preview	St. Mikes Arena		RS
 Sun Jan 3
 16	
 The Pine Trees vs Toronto Wild on 2027-01-03 at 10:30
@@ -281,14 +250,6 @@ Dukes of Gellington
 M/W Low B'
 		Mon Jan 4	8:00PM	Preview	St. Mikes Arena		RS
 17	
-Scrambled Legs vs 4 Lines on 2027-01-04 at 21:00
-Scrambled Legs
-	vs	
-4 Lines
-	
-M/W Low B'
-		Mon Jan 4	9:00PM	Preview	St. Mikes Arena		RS
-17	
 Toronto No-Dekes vs The Tanks on 2027-01-04 at 21:00
 Toronto No-Dekes
 	vs	
@@ -297,13 +258,13 @@ The Tanks
 Monday C'
 		Mon Jan 4	9:00PM	Preview	Mattamy Athletic C		RS
 17	
-Flat-Earthers vs The Sahara on 2027-01-04 at 22:00
-Flat-Earthers
+Scrambled Legs vs 4 Lines on 2027-01-04 at 21:00
+Scrambled Legs
 	vs	
-The Sahara
+4 Lines
 	
 M/W Low B'
-		Mon Jan 4	10:00PM	Preview	St. Mikes Arena		RS
+		Mon Jan 4	9:00PM	Preview	St. Mikes Arena		RS
 17	
 Peter North Stars vs Trash Pandas on 2027-01-04 at 22:00
 Peter North Stars
@@ -312,6 +273,14 @@ Trash Pandas
 	
 Monday C'
 		Mon Jan 4	10:00PM	Preview	Mattamy Athletic C		RS
+17	
+Flat-Earthers vs The Sahara on 2027-01-04 at 22:00
+Flat-Earthers
+	vs	
+The Sahara
+	
+M/W Low B'
+		Mon Jan 4	10:00PM	Preview	St. Mikes Arena		RS
 17	
 PDIYM vs Hawdogs on 2027-01-04 at 22:30
 PDIYM
@@ -469,14 +438,6 @@ Seagulls
 T/F Mid C'
 		Fri Jan 8	7:30PM	Preview	Upper Canada Colle		RS
 17	
-Galaxy Troopers vs EY KINGS on 2027-01-08 at 20:00
-Galaxy Troopers
-	vs	
-EY KINGS
-	
-T/F Mid C'
-		Fri Jan 8	8:00PM	Preview	Upper Canada Colle		RS
-17	
 Golden Knights vs Busch Leaguers on 2027-01-08 at 20:00
 Golden Knights
 	vs	
@@ -484,6 +445,14 @@ Busch Leaguers
 	
 T/F Low C'
 		Fri Jan 8	8:00PM	Preview	St. Mikes Arena		RS
+17	
+Galaxy Troopers vs EY KINGS on 2027-01-08 at 20:00
+Galaxy Troopers
+	vs	
+EY KINGS
+	
+T/F Mid C'
+		Fri Jan 8	8:00PM	Preview	Upper Canada Colle		RS
 17	
 Whalers vs Barnacles on 2027-01-08 at 20:30
 Whalers
@@ -493,13 +462,13 @@ Barnacles
 T/F Low B'
 		Fri Jan 8	8:30PM	Preview	Upper Canada Colle		RS
 17	
-Flames vs Blues on 2027-01-08 at 21:00
-Flames
+Schooners vs Fighting Quail on 2027-01-08 at 21:00
+Schooners
 	vs	
-Blues
+Fighting Quail
 	
-T/F Low C'
-		Fri Jan 8	9:00PM	Preview	St. Mikes Arena		RS
+T/F High C'
+		Fri Jan 8	9:00PM	Preview	Mattamy Athletic C		RS
 17	
 Flying Fish vs Mutineers on 2027-01-08 at 21:00
 Flying Fish
@@ -509,13 +478,13 @@ Mutineers
 T/F Low C'
 		Fri Jan 8	9:00PM	Preview	Upper Canada Colle		RS
 17	
-Schooners vs Fighting Quail on 2027-01-08 at 21:00
-Schooners
+Flames vs Blues on 2027-01-08 at 21:00
+Flames
 	vs	
-Fighting Quail
+Blues
 	
-T/F High C'
-		Fri Jan 8	9:00PM	Preview	Mattamy Athletic C		RS
+T/F Low C'
+		Fri Jan 8	9:00PM	Preview	St. Mikes Arena		RS
 17	
 Zamboneurs vs CS3PO's on 2027-01-08 at 21:30
 Zamboneurs
@@ -646,11 +615,6 @@ Da Roc Pile
 	
 T/F Mid C'
 		Sun Jan 10	10:00PM	Preview	Mattamy Athletic C		RS
-
-
-
-
-
 
 
 
